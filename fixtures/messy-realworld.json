@@ -1,0 +1,689 @@
+[
+  {
+    "id": "messy-gen-001",
+    "input": "COLONIA ESCALÓN, CASA 14b, SAN FRANCISCO GOTERA, MORAZÁN",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "28",
+      "districtCode": "19",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Escalón"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "messy-gen-002",
+    "input": "Pol. A-2 Casa #8 Soyapango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "17",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "polygon": "Polígono A-2",
+      "unit": {
+        "type": "Casa",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "messy-gen-003",
+    "input": "CP 1501, Santa Tecla",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "28",
+      "districtCode": "11",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    }
+  },
+  {
+    "id": "messy-gen-004",
+    "input": "Colonia Las Flores; Pje. Los Pinos; #22-A; Cojutepeque, Cuscatlán",
+    "expected": {
+      "departmentCode": "07",
+      "municipalityCode": "18",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "passage": {
+        "type": "Pasaje",
+        "value": "Los Pinos"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "22-A"
+      }
+    }
+  },
+  {
+    "id": "messy-gen-005",
+    "input": "1a Av. Norte Bis, Casa #7, Zacatecoluca, La Paz",
+    "expected": {
+      "departmentCode": "08",
+      "municipalityCode": "25",
+      "districtCode": "21",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Casa",
+        "value": "7"
+      }
+    }
+  },
+  {
+    "id": "messy-gen-006",
+    "input": "Colonia Las Flores, Casa 9, Sensunte, Cabañas",
+    "expected": {
+      "departmentCode": "09",
+      "municipalityCode": "10",
+      "districtCode": "06",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "alias",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "9"
+      }
+    }
+  },
+  {
+    "id": "messy-gen-007",
+    "input": "LOTIFICACIÓN LAS PALMERAS  CASA 14-B  San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "14",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Lotificación",
+        "name": "Las Palmeras"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "messy-gen-008",
+    "input": "Colonia Las Flores\nCasa #12\nIlopango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "12"
+      }
+    }
+  },
+  {
+    "id": "messy-gen-009",
+    "input": "Residencial Los Sueños, 2da Etapa, Bloque C, Local 3-B, Soyapango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "17",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "stage": "Etapa 2",
+      "polygon": "Block C",
+      "unit": {
+        "type": "Local",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "messy-gen-010",
+    "input": "Reparto La Esperanza, Casa #13, ref: junto al mercado, Mejicanos, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "08",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Reparto",
+        "name": "La Esperanza"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "13"
+      },
+      "reference": "ref: junto al mercado"
+    }
+  },
+  {
+    "id": "messy-gen-011",
+    "input": "COLONIA MIRAMONTE, CASA 14b, APOPA, SAN SALVADOR",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "21",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Miramonte"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "messy-gen-012",
+    "input": "Pol. A-2 Casa #18 Cuscatancingo, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "04",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "polygon": "Polígono A-2",
+      "unit": {
+        "type": "Casa",
+        "value": "18"
+      }
+    }
+  },
+  {
+    "id": "messy-gen-013",
+    "input": "CP 1118, Ciudad Delgado",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "19",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    }
+  },
+  {
+    "id": "messy-gen-014",
+    "input": "Residencial Los Sueños; Pje. Los Pinos; #22-A; Ayutuxtepeque, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "passage": {
+        "type": "Pasaje",
+        "value": "Los Pinos"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "22-A"
+      }
+    }
+  },
+  {
+    "id": "messy-gen-015",
+    "input": "1a Av. Norte Bis, Casa #17, San Marcos, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "24",
+      "districtCode": "12",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Casa",
+        "value": "17"
+      }
+    }
+  },
+  {
+    "id": "messy-gen-016",
+    "input": "Colonia Las Flores, Casa 9, San Martín, S.S.",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "13",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "9"
+      }
+    }
+  },
+  {
+    "id": "messy-gen-017",
+    "input": "BARRIO SAN JOSÉ  CASA 14-B  Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "15",
+      "districtCode": "10",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "San José"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "messy-gen-018",
+    "input": "Colonia Las Flores\nCasa #12\nChalchuapa, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "17",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "12"
+      }
+    }
+  },
+  {
+    "id": "messy-gen-019",
+    "input": "Residencial Los Sueños, 2da Etapa, Bloque C, Local 3-B, Metapán, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "14",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "stage": "Etapa 2",
+      "polygon": "Block C",
+      "unit": {
+        "type": "Local",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "messy-gen-020",
+    "input": "Condominio El Roble, Casa #23, ref: junto al mercado, Sonsonate",
+    "expected": {
+      "departmentCode": "03",
+      "municipalityCode": "18",
+      "districtCode": "15",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Condominio",
+        "name": "El Roble"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "23"
+      },
+      "reference": "ref: junto al mercado"
+    }
+  },
+  {
+    "id": "messy-edge-001",
+    "input": "Hola, la dirección es: Colonia Las Flores, Casa 14b, San Salvador 😀",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "14",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "messy-edge-002",
+    "input": "Colonia Centro, Casa #11, Ilopangoo, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "fuzzy",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "11"
+      }
+    }
+  },
+  {
+    "id": "messy-edge-003",
+    "input": "CP 1101, Casa #14, Soyapango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "17",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "unit": {
+        "type": "Casa",
+        "value": "14"
+      }
+    }
+  },
+  {
+    "id": "messy-edge-004",
+    "input": "COLONIA LAS FLORES|CASA #17|MEJICANOS, SAN SALVADOR",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "08",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "17"
+      }
+    }
+  },
+  {
+    "id": "messy-edge-005",
+    "input": "Colonia Las Flores, Casa #20, frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro , Santa Tecla, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "28",
+      "districtCode": "11",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "20"
+      },
+      "warning": "COMPLEMENT_TRUNCATED"
+    }
+  },
+  {
+    "id": "messy-edge-006",
+    "input": "Hola, la dirección es: Colonia Las Flores, Casa 14b, Antiguo Cuscatlán, La Libertad 😀",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "26",
+      "districtCode": "01",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "messy-edge-007",
+    "input": "Colonia Centro; Pol. G; Casa #16; San Francisco Gotera, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "28",
+      "districtCode": "19",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "polygon": "Polígono G",
+      "unit": {
+        "type": "Casa",
+        "value": "16"
+      }
+    }
+  },
+  {
+    "id": "messy-edge-008",
+    "input": "CP 1101, Casa #19, Cojutepeque, Cuscatlán",
+    "expected": {
+      "departmentCode": "07",
+      "municipalityCode": "18",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "unit": {
+        "type": "Casa",
+        "value": "19"
+      }
+    }
+  },
+  {
+    "id": "messy-edge-009",
+    "input": "COLONIA LAS FLORES|CASA #22|ZACATECOLUCA, LA PAZ",
+    "expected": {
+      "departmentCode": "08",
+      "municipalityCode": "25",
+      "districtCode": "21",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "22"
+      }
+    }
+  },
+  {
+    "id": "messy-edge-010",
+    "input": "Colonia Las Flores, Casa #25, frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro , Sensuntepeque, Cabañas",
+    "expected": {
+      "departmentCode": "09",
+      "municipalityCode": "10",
+      "districtCode": "06",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "25"
+      },
+      "warning": "COMPLEMENT_TRUNCATED"
+    }
+  },
+  {
+    "id": "messy-edge-011",
+    "input": "Hola, la dirección es: Colonia Las Flores, Casa 14b, San Miguel 😀",
+    "expected": {
+      "departmentCode": "12",
+      "municipalityCode": "22",
+      "districtCode": "17",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "messy-edge-012",
+    "input": "Colonia Centro; Pol. G; Casa #21; Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "15",
+      "districtCode": "10",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "polygon": "Polígono G",
+      "unit": {
+        "type": "Casa",
+        "value": "21"
+      }
+    }
+  },
+  {
+    "id": "messy-edge-013",
+    "input": "CP 1101, Casa #24, Sonsonate",
+    "expected": {
+      "departmentCode": "03",
+      "municipalityCode": "18",
+      "districtCode": "15",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "unit": {
+        "type": "Casa",
+        "value": "24"
+      }
+    }
+  },
+  {
+    "id": "messy-edge-014",
+    "input": "COLONIA LAS FLORES|CASA #27|USULUTÁN",
+    "expected": {
+      "departmentCode": "11",
+      "municipalityCode": "25",
+      "districtCode": "23",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "27"
+      }
+    }
+  },
+  {
+    "id": "messy-edge-015",
+    "input": "Colonia Las Flores, Casa #30, frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro frente a la iglesia parroquial del centro , La Unión",
+    "expected": {
+      "departmentCode": "14",
+      "municipalityCode": "20",
+      "districtCode": "08",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "30"
+      },
+      "warning": "COMPLEMENT_TRUNCATED"
+    }
+  }
+]

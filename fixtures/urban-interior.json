@@ -1,0 +1,1714 @@
+[
+  {
+    "id": "interior-gen-001",
+    "input": "Barrio San José, Bulevar Los Próceres, Local 3-B, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "15",
+      "districtCode": "10",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "San José"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Bulevar",
+          "name": "Los Próceres",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Local",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-002",
+    "input": "Colonia Centro, Block 5, Casa #204, Chalchuapa, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "17",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "areaType": "urban",
+      "polygon": "Block 5",
+      "unit": {
+        "type": "Casa",
+        "value": "204"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-003",
+    "input": "Lotificación Las Palmeras, Pasaje 3 Norte, Lote 8, Metapán, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "14",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Lotificación",
+        "name": "Las Palmeras"
+      },
+      "areaType": "urban",
+      "passage": {
+        "type": "Pasaje",
+        "value": "3 Norte"
+      },
+      "unit": {
+        "type": "Lote",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-004",
+    "input": "Condominio El Roble, Bulevar Merliot, frente a la iglesia, Casa #2, Sonsonate",
+    "expected": {
+      "departmentCode": "03",
+      "municipalityCode": "18",
+      "districtCode": "15",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Condominio",
+        "name": "El Roble"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Bulevar",
+          "name": "Merliot",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "reference": "frente a la iglesia",
+      "unit": {
+        "type": "Casa",
+        "value": "2"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-005",
+    "input": "Comunidad Los Pinos, Oficina 5, Acajutla, Sonsonate",
+    "expected": {
+      "departmentCode": "03",
+      "municipalityCode": "20",
+      "districtCode": "01",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Comunidad",
+        "name": "Los Pinos"
+      },
+      "areaType": "urban",
+      "unit": {
+        "type": "Oficina",
+        "value": "5"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-006",
+    "input": "Reparto La Esperanza, Avenida Independencia, Casa 14-B, Izalco, Sonsonate",
+    "expected": {
+      "departmentCode": "03",
+      "municipalityCode": "19",
+      "districtCode": "06",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Reparto",
+        "name": "La Esperanza"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Independencia",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-007",
+    "input": "Colonia Miramonte, Polígono G, Casa #22-A, Chalatenango",
+    "expected": {
+      "departmentCode": "04",
+      "municipalityCode": "36",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Miramonte"
+      },
+      "areaType": "urban",
+      "polygon": "Polígono G",
+      "unit": {
+        "type": "Casa",
+        "value": "22-A"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-008",
+    "input": "Residencial Los Ángeles, Pasaje Los Pinos, Local 3-B, Sensuntepeque, Cabañas",
+    "expected": {
+      "departmentCode": "09",
+      "municipalityCode": "10",
+      "districtCode": "06",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Ángeles"
+      },
+      "areaType": "urban",
+      "passage": {
+        "type": "Pasaje",
+        "value": "Los Pinos"
+      },
+      "unit": {
+        "type": "Local",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-009",
+    "input": "Colonia Escalón, Avenida 79 Norte, frente a la iglesia, Casa #204, Ilobasco, Cabañas",
+    "expected": {
+      "departmentCode": "09",
+      "municipalityCode": "11",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Escalón"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "79",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "reference": "frente a la iglesia",
+      "unit": {
+        "type": "Casa",
+        "value": "204"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-010",
+    "input": "Residencial Los Sueños, Lote 8, Cojutepeque, Cuscatlán",
+    "expected": {
+      "departmentCode": "07",
+      "municipalityCode": "18",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "areaType": "urban",
+      "unit": {
+        "type": "Lote",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-011",
+    "input": "Urbanización Las Palmas, Calle Circunvalación, Bodega 2, Zacatecoluca, La Paz",
+    "expected": {
+      "departmentCode": "08",
+      "municipalityCode": "25",
+      "districtCode": "21",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Urbanización",
+        "name": "Las Palmas"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Calle",
+          "name": "Circunvalación",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Bodega",
+        "value": "2"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-012",
+    "input": "Colonia Las Flores, Manzana 3, Casa #5, San Vicente",
+    "expected": {
+      "departmentCode": "10",
+      "municipalityCode": "15",
+      "districtCode": "10",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "areaType": "urban",
+      "polygon": "Manzana 3",
+      "unit": {
+        "type": "Casa",
+        "value": "5"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-013",
+    "input": "Barrio San José, Senda 4, Casa 14-B, Usulután",
+    "expected": {
+      "departmentCode": "11",
+      "municipalityCode": "25",
+      "districtCode": "23",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "San José"
+      },
+      "areaType": "urban",
+      "passage": {
+        "type": "Senda",
+        "value": "4"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-014",
+    "input": "Colonia Centro, Calle 9ª Poniente, frente a la iglesia, Casa #22-A, San Miguel",
+    "expected": {
+      "departmentCode": "12",
+      "municipalityCode": "22",
+      "districtCode": "17",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Calle",
+          "name": "9ª",
+          "cardinal": "Poniente",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "reference": "frente a la iglesia",
+      "unit": {
+        "type": "Casa",
+        "value": "22-A"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-015",
+    "input": "Lotificación Las Palmeras, Local 3-B, San Francisco Gotera, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "28",
+      "districtCode": "19",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Lotificación",
+        "name": "Las Palmeras"
+      },
+      "areaType": "urban",
+      "unit": {
+        "type": "Local",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-016",
+    "input": "Condominio El Roble, Bulevar Merliot, Apto. 204, Nivel 2, La Unión",
+    "expected": {
+      "departmentCode": "14",
+      "municipalityCode": "20",
+      "districtCode": "08",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Condominio",
+        "name": "El Roble"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Bulevar",
+          "name": "Merliot",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Apartamento",
+        "value": "204",
+        "level": "Nivel 2"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-017",
+    "input": "Comunidad Los Pinos, Polígono 14, Casa #8, Santa Rosa de Lima, La Unión",
+    "expected": {
+      "departmentCode": "14",
+      "municipalityCode": "19",
+      "districtCode": "16",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Comunidad",
+        "name": "Los Pinos"
+      },
+      "areaType": "urban",
+      "polygon": "Polígono 14",
+      "unit": {
+        "type": "Casa",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-018",
+    "input": "Reparto La Esperanza, Callejón El Amate, Bodega 2, Ahuachapán",
+    "expected": {
+      "departmentCode": "01",
+      "municipalityCode": "14",
+      "districtCode": "01",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Reparto",
+        "name": "La Esperanza"
+      },
+      "areaType": "urban",
+      "passage": {
+        "type": "Callejón",
+        "value": "El Amate"
+      },
+      "unit": {
+        "type": "Bodega",
+        "value": "2"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-019",
+    "input": "Colonia Miramonte, Calle 4ª Oriente, frente a la iglesia, Casa #5, Tacuba, Ahuachapán",
+    "expected": {
+      "departmentCode": "01",
+      "municipalityCode": "14",
+      "districtCode": "11",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Miramonte"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Calle",
+          "name": "4ª",
+          "cardinal": "Oriente",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "reference": "frente a la iglesia",
+      "unit": {
+        "type": "Casa",
+        "value": "5"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-020",
+    "input": "Residencial Los Ángeles, Casa 14-B, Atiquizaya, Ahuachapán",
+    "expected": {
+      "departmentCode": "01",
+      "municipalityCode": "13",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Ángeles"
+      },
+      "areaType": "urban",
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-021",
+    "input": "Colonia Escalón, Avenida 79 Norte, Casa 22-A, Perquín, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "27",
+      "districtCode": "16",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Escalón"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "79",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Casa",
+        "value": "22-A"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-022",
+    "input": "Residencial Los Sueños, Manzana B, Casa #3-B, Jocoro, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "28",
+      "districtCode": "12",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "areaType": "urban",
+      "polygon": "Manzana B",
+      "unit": {
+        "type": "Casa",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-023",
+    "input": "Urbanización Las Palmas, Pasaje 3 Norte, Apto. 204, Nivel 2, Santa Rosa Guachipilín, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "14",
+      "districtCode": "11",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Urbanización",
+        "name": "Las Palmas"
+      },
+      "areaType": "urban",
+      "passage": {
+        "type": "Pasaje",
+        "value": "3 Norte"
+      },
+      "unit": {
+        "type": "Apartamento",
+        "value": "204",
+        "level": "Nivel 2"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-024",
+    "input": "Colonia Las Flores, Avenida 1ª Norte Bis, frente a la iglesia, Casa #8, Juayua, Sonsonate",
+    "expected": {
+      "departmentCode": "03",
+      "municipalityCode": "17",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "reference": "frente a la iglesia",
+      "unit": {
+        "type": "Casa",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-025",
+    "input": "Barrio San José, Bodega 2, Jiquilisco, Usulután",
+    "expected": {
+      "departmentCode": "11",
+      "municipalityCode": "26",
+      "districtCode": "08",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "San José"
+      },
+      "areaType": "urban",
+      "unit": {
+        "type": "Bodega",
+        "value": "2"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-026",
+    "input": "Colonia Centro, Calle 9ª Poniente, Oficina 5, Pasaquina, La Unión",
+    "expected": {
+      "departmentCode": "14",
+      "municipalityCode": "19",
+      "districtCode": "12",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Calle",
+          "name": "9ª",
+          "cardinal": "Poniente",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Oficina",
+        "value": "5"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-027",
+    "input": "Lotificación Las Palmeras, Polígono A-2, Casa #14-B, Tejutla, Chalatenango",
+    "expected": {
+      "departmentCode": "04",
+      "municipalityCode": "35",
+      "districtCode": "33",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Lotificación",
+        "name": "Las Palmeras"
+      },
+      "areaType": "urban",
+      "polygon": "Polígono A-2",
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-028",
+    "input": "Condominio El Roble, Pasaje Los Pinos, Casa 22-A, Tecoluca, San Vicente",
+    "expected": {
+      "departmentCode": "10",
+      "municipalityCode": "15",
+      "districtCode": "11",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Condominio",
+        "name": "El Roble"
+      },
+      "areaType": "urban",
+      "passage": {
+        "type": "Pasaje",
+        "value": "Los Pinos"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "22-A"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-029",
+    "input": "Comunidad Los Pinos, Prolongación Masferrer Norte, frente a la iglesia, Casa #3-B, Chinameca, San Miguel",
+    "expected": {
+      "departmentCode": "12",
+      "municipalityCode": "23",
+      "districtCode": "05",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Comunidad",
+        "name": "Los Pinos"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Prolongación",
+          "name": "Masferrer",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "reference": "frente a la iglesia",
+      "unit": {
+        "type": "Casa",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-030",
+    "input": "Reparto La Esperanza, Apto. 204, Nivel 2, Osicala, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "28",
+      "districtCode": "15",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Reparto",
+        "name": "La Esperanza"
+      },
+      "areaType": "urban",
+      "unit": {
+        "type": "Apartamento",
+        "value": "204",
+        "level": "Nivel 2"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-031",
+    "input": "Colonia Miramonte, Calle 4ª Oriente, Lote 8, Victoria, Cabañas",
+    "expected": {
+      "departmentCode": "09",
+      "municipalityCode": "10",
+      "districtCode": "08",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Miramonte"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Calle",
+          "name": "4ª",
+          "cardinal": "Oriente",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Lote",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-032",
+    "input": "Residencial Los Ángeles, Grupo 12, Casa #2, Olocuilta, La Paz",
+    "expected": {
+      "departmentCode": "08",
+      "municipalityCode": "23",
+      "districtCode": "05",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Ángeles"
+      },
+      "areaType": "urban",
+      "polygon": "Grupo 12",
+      "unit": {
+        "type": "Casa",
+        "value": "2"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-033",
+    "input": "Colonia Escalón, Senda 4, Oficina 5, Suchitoto, Cuscatlán",
+    "expected": {
+      "departmentCode": "07",
+      "municipalityCode": "17",
+      "districtCode": "15",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Escalón"
+      },
+      "areaType": "urban",
+      "passage": {
+        "type": "Senda",
+        "value": "4"
+      },
+      "unit": {
+        "type": "Oficina",
+        "value": "5"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-034",
+    "input": "Residencial Los Sueños, Alameda Juan Pablo II, frente a la iglesia, Casa #14-B, Apaneca, Ahuachapán",
+    "expected": {
+      "departmentCode": "01",
+      "municipalityCode": "14",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Alameda",
+          "name": "Juan Pablo II",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "reference": "frente a la iglesia",
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-035",
+    "input": "Urbanización Las Palmas, Casa 22-A, Armenia, Sonsonate",
+    "expected": {
+      "departmentCode": "03",
+      "municipalityCode": "19",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Urbanización",
+        "name": "Las Palmas"
+      },
+      "areaType": "urban",
+      "unit": {
+        "type": "Casa",
+        "value": "22-A"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-036",
+    "input": "Colonia Las Flores, Avenida 1ª Norte Bis, Local 3-B, Coatepeque, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "16",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Local",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-037",
+    "input": "Barrio San José, Block C, Casa #204, Santiago de María, Usulután",
+    "expected": {
+      "departmentCode": "11",
+      "municipalityCode": "24",
+      "districtCode": "21",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "San José"
+      },
+      "areaType": "urban",
+      "polygon": "Block C",
+      "unit": {
+        "type": "Casa",
+        "value": "204"
+      }
+    }
+  },
+  {
+    "id": "interior-gen-038",
+    "input": "Colonia Centro, Callejón El Amate, Lote 8, Conchagua, La Unión",
+    "expected": {
+      "departmentCode": "14",
+      "municipalityCode": "20",
+      "districtCode": "04",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "areaType": "urban",
+      "passage": {
+        "type": "Callejón",
+        "value": "El Amate"
+      },
+      "unit": {
+        "type": "Lote",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "interior-edge-001",
+    "input": "Colonia Las Flores, Avenida Central, Casa #60, San Miguel",
+    "expected": {
+      "departmentCode": "12",
+      "municipalityCode": "22",
+      "districtCode": "17",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "60"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Central",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1
+    }
+  },
+  {
+    "id": "interior-edge-002",
+    "input": "Residencial Los Sueños, Pol. B, Casa #61, San Francisco Gotera, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "28",
+      "districtCode": "19",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "61"
+      },
+      "areaType": "urban",
+      "polygon": "Polígono B"
+    }
+  },
+  {
+    "id": "interior-edge-003",
+    "input": "Barrio El Carmen, Pje. Las Brisas, Local 5, Santa Rosa de Lima, La Unión",
+    "expected": {
+      "departmentCode": "14",
+      "municipalityCode": "19",
+      "districtCode": "16",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "El Carmen"
+      },
+      "unit": {
+        "type": "Local",
+        "value": "5"
+      },
+      "areaType": "urban",
+      "passage": {
+        "type": "Pasaje",
+        "value": "Las Brisas"
+      }
+    }
+  },
+  {
+    "id": "interior-edge-004",
+    "input": "Colonia Las Flores, Casa #63, frente a la plaza, La Unión",
+    "expected": {
+      "departmentCode": "14",
+      "municipalityCode": "20",
+      "districtCode": "08",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "63"
+      },
+      "areaType": "urban",
+      "reference": "frente a la plaza"
+    }
+  },
+  {
+    "id": "interior-edge-005",
+    "input": "Residencial Los Sueños, Avenida Central, Casa #64, Usulután",
+    "expected": {
+      "departmentCode": "11",
+      "municipalityCode": "25",
+      "districtCode": "23",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "64"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Central",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1
+    }
+  },
+  {
+    "id": "interior-edge-006",
+    "input": "Barrio El Carmen, Pol. B, Casa #65, Jiquilisco, Usulután",
+    "expected": {
+      "departmentCode": "11",
+      "municipalityCode": "26",
+      "districtCode": "08",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "El Carmen"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "65"
+      },
+      "areaType": "urban",
+      "polygon": "Polígono B"
+    }
+  },
+  {
+    "id": "interior-edge-007",
+    "input": "Colonia Las Flores, Pje. Las Brisas, Local 9, Santiago de María, Usulután",
+    "expected": {
+      "departmentCode": "11",
+      "municipalityCode": "24",
+      "districtCode": "21",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Local",
+        "value": "9"
+      },
+      "areaType": "urban",
+      "passage": {
+        "type": "Pasaje",
+        "value": "Las Brisas"
+      }
+    }
+  },
+  {
+    "id": "interior-edge-008",
+    "input": "Residencial Los Sueños, Casa #67, frente a la plaza, Chinameca, San Miguel",
+    "expected": {
+      "departmentCode": "12",
+      "municipalityCode": "23",
+      "districtCode": "05",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "67"
+      },
+      "areaType": "urban",
+      "reference": "frente a la plaza"
+    }
+  },
+  {
+    "id": "interior-edge-009",
+    "input": "Barrio El Carmen, Avenida Central, Casa #68, Jocoro, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "28",
+      "districtCode": "12",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "El Carmen"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "68"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Central",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1
+    }
+  },
+  {
+    "id": "interior-edge-010",
+    "input": "Colonia Las Flores, Pol. B, Casa #69, Perquín, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "27",
+      "districtCode": "16",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "69"
+      },
+      "areaType": "urban",
+      "polygon": "Polígono B"
+    }
+  },
+  {
+    "id": "interior-edge-011",
+    "input": "Residencial Los Sueños, Pje. Las Brisas, Local 13, Osicala, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "28",
+      "districtCode": "15",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "unit": {
+        "type": "Local",
+        "value": "13"
+      },
+      "areaType": "urban",
+      "passage": {
+        "type": "Pasaje",
+        "value": "Las Brisas"
+      }
+    }
+  },
+  {
+    "id": "interior-edge-012",
+    "input": "Barrio El Carmen, Casa #71, frente a la plaza, Pasaquina, La Unión",
+    "expected": {
+      "departmentCode": "14",
+      "municipalityCode": "19",
+      "districtCode": "12",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "El Carmen"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "71"
+      },
+      "areaType": "urban",
+      "reference": "frente a la plaza"
+    }
+  },
+  {
+    "id": "interior-edge-013",
+    "input": "Colonia Las Flores, Avenida Central, Casa #72, Ahuachapán",
+    "expected": {
+      "departmentCode": "01",
+      "municipalityCode": "14",
+      "districtCode": "01",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "72"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Central",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1
+    }
+  },
+  {
+    "id": "interior-edge-014",
+    "input": "Residencial Los Sueños, Pol. B, Casa #73, Atiquizaya, Ahuachapán",
+    "expected": {
+      "departmentCode": "01",
+      "municipalityCode": "13",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "73"
+      },
+      "areaType": "urban",
+      "polygon": "Polígono B"
+    }
+  },
+  {
+    "id": "interior-edge-015",
+    "input": "Barrio El Carmen, Pje. Las Brisas, Local 17, Tacuba, Ahuachapán",
+    "expected": {
+      "departmentCode": "01",
+      "municipalityCode": "14",
+      "districtCode": "11",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "El Carmen"
+      },
+      "unit": {
+        "type": "Local",
+        "value": "17"
+      },
+      "areaType": "urban",
+      "passage": {
+        "type": "Pasaje",
+        "value": "Las Brisas"
+      }
+    }
+  },
+  {
+    "id": "interior-edge-016",
+    "input": "Colonia Las Flores, Casa #75, frente a la plaza, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "15",
+      "districtCode": "10",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "75"
+      },
+      "areaType": "urban",
+      "reference": "frente a la plaza"
+    }
+  },
+  {
+    "id": "interior-edge-017",
+    "input": "Residencial Los Sueños, Avenida Central, Casa #76, Chalchuapa, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "17",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "76"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Central",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1
+    }
+  },
+  {
+    "id": "interior-edge-018",
+    "input": "Barrio El Carmen, Pol. B, Casa #77, Metapán, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "14",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "El Carmen"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "77"
+      },
+      "areaType": "urban",
+      "polygon": "Polígono B"
+    }
+  },
+  {
+    "id": "interior-edge-019",
+    "input": "Colonia Las Flores, Pje. Las Brisas, Local 21, Coatepeque, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "16",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Local",
+        "value": "21"
+      },
+      "areaType": "urban",
+      "passage": {
+        "type": "Pasaje",
+        "value": "Las Brisas"
+      }
+    }
+  },
+  {
+    "id": "interior-edge-020",
+    "input": "Residencial Los Sueños, Casa #79, frente a la plaza, Sonsonate",
+    "expected": {
+      "departmentCode": "03",
+      "municipalityCode": "18",
+      "districtCode": "15",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "79"
+      },
+      "areaType": "urban",
+      "reference": "frente a la plaza"
+    }
+  },
+  {
+    "id": "interior-edge-021",
+    "input": "Barrio El Carmen, Avenida Central, Casa #80, Acajutla, Sonsonate",
+    "expected": {
+      "departmentCode": "03",
+      "municipalityCode": "20",
+      "districtCode": "01",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "El Carmen"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "80"
+      },
+      "areaType": "urban",
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Central",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1
+    }
+  },
+  {
+    "id": "interior-edge-022",
+    "input": "Colonia Las Flores, Pol. B, Casa #81, Izalco, Sonsonate",
+    "expected": {
+      "departmentCode": "03",
+      "municipalityCode": "19",
+      "districtCode": "06",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "81"
+      },
+      "areaType": "urban",
+      "polygon": "Polígono B"
+    }
+  },
+  {
+    "id": "interior-edge-023",
+    "input": "Residencial Los Sueños, Pje. Las Brisas, Local 25, Juayua, Sonsonate",
+    "expected": {
+      "departmentCode": "03",
+      "municipalityCode": "17",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "unit": {
+        "type": "Local",
+        "value": "25"
+      },
+      "areaType": "urban",
+      "passage": {
+        "type": "Pasaje",
+        "value": "Las Brisas"
+      }
+    }
+  },
+  {
+    "id": "interior-edge-024",
+    "input": "Barrio El Carmen, Casa #83, frente a la plaza, Armenia, Sonsonate",
+    "expected": {
+      "departmentCode": "03",
+      "municipalityCode": "19",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "El Carmen"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "83"
+      },
+      "areaType": "urban",
+      "reference": "frente a la plaza"
+    }
+  },
+  {
+    "id": "interior-edge-025",
+    "input": "Colonia Centro, Casa #80, Morazán Sur, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "28",
+      "ambiguous": false
+    }
+  },
+  {
+    "id": "interior-edge-026",
+    "input": "Colonia Centro, Casa #81, San Miguel Centro, San Miguel",
+    "expected": {
+      "departmentCode": "12",
+      "municipalityCode": "22",
+      "ambiguous": false
+    }
+  },
+  {
+    "id": "interior-edge-027",
+    "input": "Colonia Centro, Casa #82, Santa Ana Oeste, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "17",
+      "ambiguous": false
+    }
+  },
+  {
+    "id": "interior-edge-028",
+    "input": "Colonia Centro, Casa #83, Usulután Este, Usulután",
+    "expected": {
+      "departmentCode": "11",
+      "municipalityCode": "25",
+      "ambiguous": false
+    }
+  },
+  {
+    "id": "interior-edge-029",
+    "input": "Colonia Centro, Casa #84, La Unión Norte, La Unión",
+    "expected": {
+      "departmentCode": "14",
+      "municipalityCode": "19",
+      "ambiguous": false
+    }
+  },
+  {
+    "id": "interior-edge-030",
+    "input": "Colonia Centro, Casa #85, Ahuachapán Norte, Ahuachapán",
+    "expected": {
+      "departmentCode": "01",
+      "municipalityCode": "13",
+      "ambiguous": false
+    }
+  },
+  {
+    "id": "interior-edge-031",
+    "input": "Colonia Centro, Casa #86, Sonsonate Centro, Sonsonate",
+    "expected": {
+      "departmentCode": "03",
+      "municipalityCode": "18",
+      "ambiguous": false
+    }
+  },
+  {
+    "id": "interior-edge-032",
+    "input": "Calle Los Próceres, Gotera, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "28",
+      "districtCode": "19",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "alias"
+    }
+  },
+  {
+    "id": "interior-edge-033",
+    "input": "Calle Principal, Cojute, Cuscatlán",
+    "expected": {
+      "departmentCode": "07",
+      "municipalityCode": "18",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "alias"
+    }
+  },
+  {
+    "id": "interior-edge-034",
+    "input": "Bulevar Los Próceres, Zaca, La Paz",
+    "expected": {
+      "departmentCode": "08",
+      "municipalityCode": "25",
+      "districtCode": "21",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "alias"
+    }
+  },
+  {
+    "id": "interior-edge-035",
+    "input": "Avenida Independencia, Sta. Ana, S.A.",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "15",
+      "districtCode": "10",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "alias"
+    }
+  },
+  {
+    "id": "interior-edge-036",
+    "input": "Colonia Centro, Casa #91, Santa Ana, S.A.",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "15",
+      "districtCode": "10",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    }
+  },
+  {
+    "id": "interior-edge-037",
+    "input": "Colonia Centro, Casa #92, San Miguel, S.M.",
+    "expected": {
+      "departmentCode": "12",
+      "municipalityCode": "22",
+      "districtCode": "17",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    }
+  }
+]

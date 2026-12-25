@@ -1,0 +1,76 @@
+{
+  "generatedAt": "2026-12-24",
+  "totalCases": 300,
+  "counts": {
+    "TOTAL": 300,
+    "AMSS": 105,
+    "Interior": 75,
+    "Rural": 60,
+    "Difícil": 35,
+    "Homónimos": 25
+  },
+  "accuracy": {
+    "TOTAL": {
+      "territorial": 1,
+      "asentamiento": 1,
+      "via": 1,
+      "unidad": 1,
+      "global": 1
+    },
+    "AMSS": {
+      "territorial": 1,
+      "asentamiento": 1,
+      "via": 1,
+      "unidad": 1,
+      "global": 1
+    },
+    "Interior": {
+      "territorial": 1,
+      "asentamiento": 1,
+      "via": 1,
+      "unidad": 1,
+      "global": 1
+    },
+    "Rural": {
+      "territorial": 1,
+      "asentamiento": 1,
+      "via": 1,
+      "unidad": 1,
+      "global": 1
+    },
+    "Difícil": {
+      "territorial": 1,
+      "asentamiento": 1,
+      "via": 1,
+      "unidad": 1,
+      "global": 1
+    },
+    "Homónimos": {
+      "territorial": 1,
+      "asentamiento": 1,
+      "via": 1,
+      "unidad": 1,
+      "global": 1
+    }
+  },
+  "gates": {
+    "territorial": {
+      "threshold": 0.97,
+      "actual": 1
+    },
+    "asentamiento": {
+      "threshold": 0.92,
+      "actual": 1
+    },
+    "via": {
+      "threshold": 0.92,
+      "actual": 1
+    },
+    "unidad": {
+      "threshold": 0.92,
+      "actual": 1
+    }
+  },
+  "gatesPass": true,
+  "failures": []
+}

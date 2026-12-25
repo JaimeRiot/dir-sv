@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.workbuddy-ai/
+*.tsbuildinfo
+.DS_Store
+.size/
+*.log
+.env
+.env.*

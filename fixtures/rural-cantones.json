@@ -1,0 +1,1658 @@
+[
+  {
+    "id": "rural-gen-001",
+    "input": "Cantón El Amate, Caserío Los Ranchos, Carretera Troncal del Norte Km 12.5, Chalatenango",
+    "expected": {
+      "departmentCode": "04",
+      "municipalityCode": "36",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "El Amate"
+      },
+      "subSettlement": {
+        "type": "Caserío",
+        "name": "Los Ranchos"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Troncal",
+          "cardinal": "Norte",
+          "kilometer": "12.5"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "12.5"
+    }
+  },
+  {
+    "id": "rural-gen-002",
+    "input": "Parcelación Las Lomas, Lote 8, Sensuntepeque, Cabañas",
+    "expected": {
+      "departmentCode": "09",
+      "municipalityCode": "10",
+      "districtCode": "06",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Parcelación",
+        "name": "Las Lomas"
+      },
+      "unit": {
+        "type": "Lote",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "rural-gen-003",
+    "input": "Caserío Los Laureles, Carretera al Puerto de La Libertad Km 18, Casa #3, Tejutla, Chalatenango",
+    "expected": {
+      "departmentCode": "04",
+      "municipalityCode": "35",
+      "districtCode": "33",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Caserío",
+        "name": "Los Laureles"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Puerto de la Libertad",
+          "cardinal": null,
+          "kilometer": "18"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "18",
+      "unit": {
+        "type": "Casa",
+        "value": "3"
+      }
+    }
+  },
+  {
+    "id": "rural-gen-004",
+    "input": "Finca El Cedral, Carretera Ruta Militar Km 152, Ilobasco, Cabañas",
+    "expected": {
+      "departmentCode": "09",
+      "municipalityCode": "11",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Finca",
+        "name": "El Cedral"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Ruta Militar",
+          "cardinal": null,
+          "kilometer": "152"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "152"
+    }
+  },
+  {
+    "id": "rural-gen-005",
+    "input": "Cantón San Juan, Pasaje Los Pinos, Casa #9, Victoria, Cabañas",
+    "expected": {
+      "departmentCode": "09",
+      "municipalityCode": "10",
+      "districtCode": "08",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "San Juan"
+      },
+      "passage": {
+        "type": "Pasaje",
+        "value": "Los Pinos"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "9"
+      }
+    }
+  },
+  {
+    "id": "rural-gen-006",
+    "input": "Cantón Las Lomas, Caserío La Laguna, Carretera Comalapa Km 24, Suchitoto, Cuscatlán",
+    "expected": {
+      "departmentCode": "07",
+      "municipalityCode": "17",
+      "districtCode": "15",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "Las Lomas"
+      },
+      "subSettlement": {
+        "type": "Caserío",
+        "name": "La Laguna"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Comalapa",
+          "cardinal": null,
+          "kilometer": "24"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "24"
+    }
+  },
+  {
+    "id": "rural-gen-007",
+    "input": "Parcelación Las Lomas, Lote 8, Cojutepeque, Cuscatlán",
+    "expected": {
+      "departmentCode": "07",
+      "municipalityCode": "18",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Parcelación",
+        "name": "Las Lomas"
+      },
+      "unit": {
+        "type": "Lote",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "rural-gen-008",
+    "input": "Caserío Los Ranchos, Carretera Panamericana Km 14.5, Casa #3, San Francisco Gotera, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "28",
+      "districtCode": "19",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Caserío",
+        "name": "Los Ranchos"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Panamericana",
+          "cardinal": null,
+          "kilometer": "14.5"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "14.5",
+      "unit": {
+        "type": "Casa",
+        "value": "3"
+      }
+    }
+  },
+  {
+    "id": "rural-gen-009",
+    "input": "Finca El Cedral, Carretera al Puerto de La Libertad Km 18, Perquín, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "27",
+      "districtCode": "16",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Finca",
+        "name": "El Cedral"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Puerto de la Libertad",
+          "cardinal": null,
+          "kilometer": "18"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "18"
+    }
+  },
+  {
+    "id": "rural-gen-010",
+    "input": "Cantón La Bolsa, Senda 4, Casa #14, Jocoro, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "28",
+      "districtCode": "12",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "La Bolsa"
+      },
+      "passage": {
+        "type": "Senda",
+        "value": "4"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "14"
+      }
+    }
+  },
+  {
+    "id": "rural-gen-011",
+    "input": "Cantón Los Pinos, Caserío El Roble, Desvío a Suchitoto, Zacatecoluca, La Paz",
+    "expected": {
+      "departmentCode": "08",
+      "municipalityCode": "25",
+      "districtCode": "21",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "Los Pinos"
+      },
+      "subSettlement": {
+        "type": "Caserío",
+        "name": "El Roble"
+      },
+      "streets": [
+        {
+          "type": "Desvío",
+          "name": "A Suchitoto",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1
+    }
+  },
+  {
+    "id": "rural-gen-012",
+    "input": "Parcelación Las Lomas, Lote 8, Olocuilta, La Paz",
+    "expected": {
+      "departmentCode": "08",
+      "municipalityCode": "23",
+      "districtCode": "05",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Parcelación",
+        "name": "Las Lomas"
+      },
+      "unit": {
+        "type": "Lote",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "rural-gen-013",
+    "input": "Caserío La Laguna, Carretera Troncal del Norte Km 12.5, Casa #3, Metapán, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "14",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Caserío",
+        "name": "La Laguna"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Troncal",
+          "cardinal": "Norte",
+          "kilometer": "12.5"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "12.5",
+      "unit": {
+        "type": "Casa",
+        "value": "3"
+      }
+    }
+  },
+  {
+    "id": "rural-gen-014",
+    "input": "Finca El Cedral, Carretera Panamericana Km 14.5, Chalchuapa, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "17",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Finca",
+        "name": "El Cedral"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Panamericana",
+          "cardinal": null,
+          "kilometer": "14.5"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "14.5"
+    }
+  },
+  {
+    "id": "rural-gen-015",
+    "input": "Cantón El Carrizal, Callejón El Amate, Casa #19, Santiago de María, Usulután",
+    "expected": {
+      "departmentCode": "11",
+      "municipalityCode": "24",
+      "districtCode": "21",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "El Carrizal"
+      },
+      "passage": {
+        "type": "Callejón",
+        "value": "El Amate"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "19"
+      }
+    }
+  },
+  {
+    "id": "rural-gen-016",
+    "input": "Cantón La Paz, Caserío Las Delicias, Carretera Ruta Militar Km 152, Ciudad Barrios, San Miguel",
+    "expected": {
+      "departmentCode": "12",
+      "municipalityCode": "21",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "La Paz"
+      },
+      "subSettlement": {
+        "type": "Caserío",
+        "name": "Las Delicias"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Ruta Militar",
+          "cardinal": null,
+          "kilometer": "152"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "152"
+    }
+  },
+  {
+    "id": "rural-gen-017",
+    "input": "Parcelación Las Lomas, Lote 8, Santa Rosa de Lima, La Unión",
+    "expected": {
+      "departmentCode": "14",
+      "municipalityCode": "19",
+      "districtCode": "16",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Parcelación",
+        "name": "Las Lomas"
+      },
+      "unit": {
+        "type": "Lote",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "rural-gen-018",
+    "input": "Caserío El Roble, Carretera Comalapa Km 24, Casa #3, San Juan Opico, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "24",
+      "districtCode": "15",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Caserío",
+        "name": "El Roble"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Comalapa",
+          "cardinal": null,
+          "kilometer": "24"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "24",
+      "unit": {
+        "type": "Casa",
+        "value": "3"
+      }
+    }
+  },
+  {
+    "id": "rural-gen-019",
+    "input": "Finca El Cedral, Carretera Troncal del Norte Km 12.5, Atiquizaya, Ahuachapán",
+    "expected": {
+      "departmentCode": "01",
+      "municipalityCode": "13",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Finca",
+        "name": "El Cedral"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Troncal",
+          "cardinal": "Norte",
+          "kilometer": "12.5"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "12.5"
+    }
+  },
+  {
+    "id": "rural-gen-020",
+    "input": "Cantón El Cedral, Pasaje 3 Norte, Casa #24, Juayua, Sonsonate",
+    "expected": {
+      "departmentCode": "03",
+      "municipalityCode": "17",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "El Cedral"
+      },
+      "passage": {
+        "type": "Pasaje",
+        "value": "3 Norte"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "24"
+      }
+    }
+  },
+  {
+    "id": "rural-gen-021",
+    "input": "Cantón San Juan, Caserío El Mango, Carretera al Puerto de La Libertad Km 18, Tecoluca, San Vicente",
+    "expected": {
+      "departmentCode": "10",
+      "municipalityCode": "15",
+      "districtCode": "11",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "San Juan"
+      },
+      "subSettlement": {
+        "type": "Caserío",
+        "name": "El Mango"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Puerto de la Libertad",
+          "cardinal": null,
+          "kilometer": "18"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "18"
+    }
+  },
+  {
+    "id": "rural-gen-022",
+    "input": "Parcelación Las Lomas, Lote 8, La Palma, Chalatenango",
+    "expected": {
+      "departmentCode": "04",
+      "municipalityCode": "34",
+      "districtCode": "12",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Parcelación",
+        "name": "Las Lomas"
+      },
+      "unit": {
+        "type": "Lote",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "rural-gen-023",
+    "input": "Caserío Las Delicias, Desvío a Suchitoto, Casa #3, Arambala, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "27",
+      "districtCode": "01",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Caserío",
+        "name": "Las Delicias"
+      },
+      "streets": [
+        {
+          "type": "Desvío",
+          "name": "A Suchitoto",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Casa",
+        "value": "3"
+      }
+    }
+  },
+  {
+    "id": "rural-gen-024",
+    "input": "Finca El Cedral, Carretera Comalapa Km 24, Cinquera, Cabañas",
+    "expected": {
+      "departmentCode": "09",
+      "municipalityCode": "11",
+      "districtCode": "01",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Finca",
+        "name": "El Cedral"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Comalapa",
+          "cardinal": null,
+          "kilometer": "24"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "24"
+    }
+  },
+  {
+    "id": "rural-gen-025",
+    "input": "Cantón El Amate, Pasaje Los Pinos, Casa #29, San Pedro Masahuat, La Paz",
+    "expected": {
+      "departmentCode": "08",
+      "municipalityCode": "23",
+      "districtCode": "15",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "El Amate"
+      },
+      "passage": {
+        "type": "Pasaje",
+        "value": "Los Pinos"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "29"
+      }
+    }
+  },
+  {
+    "id": "rural-gen-026",
+    "input": "Cantón La Bolsa, Caserío La Ceiba, Carretera Panamericana Km 14.5, Texistepeque, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "14",
+      "districtCode": "13",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "La Bolsa"
+      },
+      "subSettlement": {
+        "type": "Caserío",
+        "name": "La Ceiba"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Panamericana",
+          "cardinal": null,
+          "kilometer": "14.5"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "14.5"
+    }
+  },
+  {
+    "id": "rural-gen-027",
+    "input": "Parcelación Las Lomas, Lote 8, Sesori, San Miguel",
+    "expected": {
+      "departmentCode": "12",
+      "municipalityCode": "21",
+      "districtCode": "19",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Parcelación",
+        "name": "Las Lomas"
+      },
+      "unit": {
+        "type": "Lote",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "rural-gen-028",
+    "input": "Caserío El Mango, Carretera Ruta Militar Km 152, Casa #3, Berlín, Usulután",
+    "expected": {
+      "departmentCode": "11",
+      "municipalityCode": "24",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Caserío",
+        "name": "El Mango"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Ruta Militar",
+          "cardinal": null,
+          "kilometer": "152"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "152",
+      "unit": {
+        "type": "Casa",
+        "value": "3"
+      }
+    }
+  },
+  {
+    "id": "rural-gen-029",
+    "input": "Finca El Cedral, Desvío a Suchitoto, Intipucá, La Unión",
+    "expected": {
+      "departmentCode": "14",
+      "municipalityCode": "20",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Finca",
+        "name": "El Cedral"
+      },
+      "streets": [
+        {
+          "type": "Desvío",
+          "name": "A Suchitoto",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1
+    }
+  },
+  {
+    "id": "rural-gen-030",
+    "input": "Cantón Las Lomas, Senda 4, Casa #34, Tenancingo, Cuscatlán",
+    "expected": {
+      "departmentCode": "07",
+      "municipalityCode": "18",
+      "districtCode": "16",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "Las Lomas"
+      },
+      "passage": {
+        "type": "Senda",
+        "value": "4"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "34"
+      }
+    }
+  },
+  {
+    "id": "rural-edge-001",
+    "input": "Cantón El Amate, Caserío Los Ranchos, Carretera Troncal del Norte Km 12.5, Chalatenango",
+    "expected": {
+      "departmentCode": "04",
+      "municipalityCode": "36",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "El Amate"
+      },
+      "subSettlement": {
+        "type": "Caserío",
+        "name": "Los Ranchos"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Troncal",
+          "cardinal": "Norte",
+          "kilometer": "12.5"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "12.5"
+    }
+  },
+  {
+    "id": "rural-edge-002",
+    "input": "Finca El Cedral, Carretera Panamericana Km 14.5, Sensuntepeque, Cabañas",
+    "expected": {
+      "departmentCode": "09",
+      "municipalityCode": "10",
+      "districtCode": "06",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Finca",
+        "name": "El Cedral"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Panamericana",
+          "cardinal": null,
+          "kilometer": "14.5"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "14.5"
+    }
+  },
+  {
+    "id": "rural-edge-003",
+    "input": "Caserío El Roble, Senda 4, Casa #5, Tejutla, Chalatenango",
+    "expected": {
+      "departmentCode": "04",
+      "municipalityCode": "35",
+      "districtCode": "33",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Caserío",
+        "name": "El Roble"
+      },
+      "passage": {
+        "type": "Senda",
+        "value": "4"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "5"
+      }
+    }
+  },
+  {
+    "id": "rural-edge-004",
+    "input": "CANTON EL CEDRAL CASA #10 CARRETERA RUTA MILITAR KM 152 ILOBASCO, CABAÑAS",
+    "expected": {
+      "departmentCode": "09",
+      "municipalityCode": "11",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "El Cedral"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "10"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Ruta Militar",
+          "cardinal": null,
+          "kilometer": "152"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "152"
+    }
+  },
+  {
+    "id": "rural-edge-005",
+    "input": "Cantón San Juan, Desvío a Suchitoto, frente a la escuela rural, Suchitoto, Cuscatlán",
+    "expected": {
+      "departmentCode": "07",
+      "municipalityCode": "17",
+      "districtCode": "15",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "San Juan"
+      },
+      "streets": [
+        {
+          "type": "Desvío",
+          "name": "A Suchitoto",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "reference": "frente a la escuela rural"
+    }
+  },
+  {
+    "id": "rural-edge-006",
+    "input": "Cantón Las Lomas, Caserío La Laguna, Carretera Comalapa Km 24, Cojutepeque, Cuscatlán",
+    "expected": {
+      "departmentCode": "07",
+      "municipalityCode": "18",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "Las Lomas"
+      },
+      "subSettlement": {
+        "type": "Caserío",
+        "name": "La Laguna"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Comalapa",
+          "cardinal": null,
+          "kilometer": "24"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "24"
+    }
+  },
+  {
+    "id": "rural-edge-007",
+    "input": "Finca El Cedral, Carretera Troncal del Norte Km 12.5, San Francisco Gotera, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "28",
+      "districtCode": "19",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Finca",
+        "name": "El Cedral"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Troncal",
+          "cardinal": "Norte",
+          "kilometer": "12.5"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "12.5"
+    }
+  },
+  {
+    "id": "rural-edge-008",
+    "input": "Caserío Los Ranchos, Senda 9, Casa #10, Perquín, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "27",
+      "districtCode": "16",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Caserío",
+        "name": "Los Ranchos"
+      },
+      "passage": {
+        "type": "Senda",
+        "value": "9"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "10"
+      }
+    }
+  },
+  {
+    "id": "rural-edge-009",
+    "input": "CANTON EL AMATE CASA #15 CARRETERA AL PUERTO DE LA LIBERTAD KM 18 JOCORO, MORAZÁN",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "28",
+      "districtCode": "12",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "El Amate"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "15"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Puerto de la Libertad",
+          "cardinal": null,
+          "kilometer": "18"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "18"
+    }
+  },
+  {
+    "id": "rural-edge-010",
+    "input": "Cantón La Bolsa, Carretera Ruta Militar Km 152, frente a la escuela rural, Zacatecoluca, La Paz",
+    "expected": {
+      "departmentCode": "08",
+      "municipalityCode": "25",
+      "districtCode": "21",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "La Bolsa"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Ruta Militar",
+          "cardinal": null,
+          "kilometer": "152"
+        }
+      ],
+      "streetCount": 1,
+      "reference": "frente a la escuela rural",
+      "kilometer": "152"
+    }
+  },
+  {
+    "id": "rural-edge-011",
+    "input": "Cantón Los Pinos, Caserío El Roble, Desvío a Suchitoto, Olocuilta, La Paz",
+    "expected": {
+      "departmentCode": "08",
+      "municipalityCode": "23",
+      "districtCode": "05",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "Los Pinos"
+      },
+      "subSettlement": {
+        "type": "Caserío",
+        "name": "El Roble"
+      },
+      "streets": [
+        {
+          "type": "Desvío",
+          "name": "A Suchitoto",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1
+    }
+  },
+  {
+    "id": "rural-edge-012",
+    "input": "Finca El Cedral, Carretera Comalapa Km 24, Metapán, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "14",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Finca",
+        "name": "El Cedral"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Comalapa",
+          "cardinal": null,
+          "kilometer": "24"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "24"
+    }
+  },
+  {
+    "id": "rural-edge-013",
+    "input": "Caserío La Ceiba, Senda 5, Casa #15, Chalchuapa, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "17",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Caserío",
+        "name": "La Ceiba"
+      },
+      "passage": {
+        "type": "Senda",
+        "value": "5"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "15"
+      }
+    }
+  },
+  {
+    "id": "rural-edge-014",
+    "input": "CANTON LAS LOMAS CASA #20 CARRETERA PANAMERICANA KM 14.5 SANTIAGO DE MARÍA, USULUTÁN",
+    "expected": {
+      "departmentCode": "11",
+      "municipalityCode": "24",
+      "districtCode": "21",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "Las Lomas"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "20"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Panamericana",
+          "cardinal": null,
+          "kilometer": "14.5"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "14.5"
+    }
+  },
+  {
+    "id": "rural-edge-015",
+    "input": "Cantón El Carrizal, Carretera al Puerto de La Libertad Km 18, frente a la escuela rural, Ciudad Barrios, San Miguel",
+    "expected": {
+      "departmentCode": "12",
+      "municipalityCode": "21",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "El Carrizal"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Puerto de la Libertad",
+          "cardinal": null,
+          "kilometer": "18"
+        }
+      ],
+      "streetCount": 1,
+      "reference": "frente a la escuela rural",
+      "kilometer": "18"
+    }
+  },
+  {
+    "id": "rural-edge-016",
+    "input": "Cantón La Paz, Caserío Las Delicias, Carretera Ruta Militar Km 152, Santa Rosa de Lima, La Unión",
+    "expected": {
+      "departmentCode": "14",
+      "municipalityCode": "19",
+      "districtCode": "16",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "La Paz"
+      },
+      "subSettlement": {
+        "type": "Caserío",
+        "name": "Las Delicias"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Ruta Militar",
+          "cardinal": null,
+          "kilometer": "152"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "152"
+    }
+  },
+  {
+    "id": "rural-edge-017",
+    "input": "Finca El Cedral, Desvío a Suchitoto, San Juan Opico, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "24",
+      "districtCode": "15",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Finca",
+        "name": "El Cedral"
+      },
+      "streets": [
+        {
+          "type": "Desvío",
+          "name": "A Suchitoto",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1
+    }
+  },
+  {
+    "id": "rural-edge-018",
+    "input": "Caserío Las Delicias, Senda 10, Casa #20, Atiquizaya, Ahuachapán",
+    "expected": {
+      "departmentCode": "01",
+      "municipalityCode": "13",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Caserío",
+        "name": "Las Delicias"
+      },
+      "passage": {
+        "type": "Senda",
+        "value": "10"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "20"
+      }
+    }
+  },
+  {
+    "id": "rural-edge-019",
+    "input": "CANTON LOS PINOS CASA #25 CARRETERA TRONCAL DEL NORTE KM 12.5 JUAYUA, SONSONATE",
+    "expected": {
+      "departmentCode": "03",
+      "municipalityCode": "17",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "Los Pinos"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "25"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Troncal",
+          "cardinal": "Norte",
+          "kilometer": "12.5"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "12.5"
+    }
+  },
+  {
+    "id": "rural-edge-020",
+    "input": "Cantón El Cedral, Carretera Panamericana Km 14.5, frente a la escuela rural, Tecoluca, San Vicente",
+    "expected": {
+      "departmentCode": "10",
+      "municipalityCode": "15",
+      "districtCode": "11",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "El Cedral"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Panamericana",
+          "cardinal": null,
+          "kilometer": "14.5"
+        }
+      ],
+      "streetCount": 1,
+      "reference": "frente a la escuela rural",
+      "kilometer": "14.5"
+    }
+  },
+  {
+    "id": "rural-edge-021",
+    "input": "Cantón San Juan, Caserío El Mango, Carretera al Puerto de La Libertad Km 18, La Palma, Chalatenango",
+    "expected": {
+      "departmentCode": "04",
+      "municipalityCode": "34",
+      "districtCode": "12",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "San Juan"
+      },
+      "subSettlement": {
+        "type": "Caserío",
+        "name": "El Mango"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Puerto de la Libertad",
+          "cardinal": null,
+          "kilometer": "18"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "18"
+    }
+  },
+  {
+    "id": "rural-edge-022",
+    "input": "Finca El Cedral, Carretera Ruta Militar Km 152, Arambala, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "27",
+      "districtCode": "01",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Finca",
+        "name": "El Cedral"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Ruta Militar",
+          "cardinal": null,
+          "kilometer": "152"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "152"
+    }
+  },
+  {
+    "id": "rural-edge-023",
+    "input": "Caserío La Laguna, Senda 6, Casa #25, Cinquera, Cabañas",
+    "expected": {
+      "departmentCode": "09",
+      "municipalityCode": "11",
+      "districtCode": "01",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Caserío",
+        "name": "La Laguna"
+      },
+      "passage": {
+        "type": "Senda",
+        "value": "6"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "25"
+      }
+    }
+  },
+  {
+    "id": "rural-edge-024",
+    "input": "CANTON LA PAZ CASA #30 CARRETERA COMALAPA KM 24 SAN PEDRO MASAHUAT, LA PAZ",
+    "expected": {
+      "departmentCode": "08",
+      "municipalityCode": "23",
+      "districtCode": "15",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "La Paz"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "30"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Comalapa",
+          "cardinal": null,
+          "kilometer": "24"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "24"
+    }
+  },
+  {
+    "id": "rural-edge-025",
+    "input": "Cantón El Amate, Carretera Troncal del Norte Km 12.5, frente a la escuela rural, Texistepeque, Santa Ana",
+    "expected": {
+      "departmentCode": "02",
+      "municipalityCode": "14",
+      "districtCode": "13",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "El Amate"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Troncal",
+          "cardinal": "Norte",
+          "kilometer": "12.5"
+        }
+      ],
+      "streetCount": 1,
+      "reference": "frente a la escuela rural",
+      "kilometer": "12.5"
+    }
+  },
+  {
+    "id": "rural-edge-026",
+    "input": "Cantón La Bolsa, Caserío La Ceiba, Carretera Panamericana Km 14.5, Sesori, San Miguel",
+    "expected": {
+      "departmentCode": "12",
+      "municipalityCode": "21",
+      "districtCode": "19",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "La Bolsa"
+      },
+      "subSettlement": {
+        "type": "Caserío",
+        "name": "La Ceiba"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Panamericana",
+          "cardinal": null,
+          "kilometer": "14.5"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "14.5"
+    }
+  },
+  {
+    "id": "rural-edge-027",
+    "input": "Finca El Cedral, Carretera al Puerto de La Libertad Km 18, Berlín, Usulután",
+    "expected": {
+      "departmentCode": "11",
+      "municipalityCode": "24",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Finca",
+        "name": "El Cedral"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Puerto de la Libertad",
+          "cardinal": null,
+          "kilometer": "18"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "18"
+    }
+  },
+  {
+    "id": "rural-edge-028",
+    "input": "Caserío Los Laureles, Senda 2, Casa #30, Intipucá, La Unión",
+    "expected": {
+      "departmentCode": "14",
+      "municipalityCode": "20",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Caserío",
+        "name": "Los Laureles"
+      },
+      "passage": {
+        "type": "Senda",
+        "value": "2"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "30"
+      }
+    }
+  },
+  {
+    "id": "rural-edge-029",
+    "input": "CANTON SAN JUAN CASA #35 CARRETERA COMALAPA KM 24 TENANCINGO, CUSCATLÁN",
+    "expected": {
+      "departmentCode": "07",
+      "municipalityCode": "18",
+      "districtCode": "16",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "San Juan"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "35"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Comalapa",
+          "cardinal": null,
+          "kilometer": "24"
+        }
+      ],
+      "streetCount": 1,
+      "kilometer": "24"
+    }
+  },
+  {
+    "id": "rural-edge-030",
+    "input": "Cantón Las Lomas, Carretera Comalapa Km 24, frente a la escuela rural, Concepción Quezaltepeque, Chalatenango",
+    "expected": {
+      "departmentCode": "04",
+      "municipalityCode": "36",
+      "districtCode": "06",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "areaType": "rural",
+      "settlement": {
+        "type": "Cantón",
+        "name": "Las Lomas"
+      },
+      "streets": [
+        {
+          "type": "Carretera",
+          "name": "Comalapa",
+          "cardinal": null,
+          "kilometer": "24"
+        }
+      ],
+      "streetCount": 1,
+      "reference": "frente a la escuela rural",
+      "kilometer": "24"
+    }
+  }
+]

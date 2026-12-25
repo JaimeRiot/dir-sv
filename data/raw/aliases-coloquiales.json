@@ -1,0 +1,18 @@
+{
+  "description": "Alias coloquiales y abreviaturas frecuentes de distritos. Curaduría inicial basada en la especificación (§5) y en abreviaturas oficiales del CAT-008. Los alias cortos o ambiguos se marcan con requiresContext=true para que el parser exija contexto adicional.",
+  "version": "0.1.0",
+  "retrievedAt": "2026-12-24",
+  "entries": [
+    { "alias": "gotera", "districtId": "morazan/san-francisco-gotera", "requiresContext": false },
+    { "alias": "sf gotera", "districtId": "morazan/san-francisco-gotera", "requiresContext": false },
+    { "alias": "san fco gotera", "districtId": "morazan/san-francisco-gotera", "requiresContext": false },
+    { "alias": "soya", "districtId": "san-salvador/soyapango", "requiresContext": false },
+    { "alias": "sta tecla", "districtId": "la-libertad/santa-tecla", "requiresContext": false },
+    { "alias": "sta ana", "districtId": "santa-ana/santa-ana", "requiresContext": false },
+    { "alias": "cojute", "districtId": "cuscatlan/cojutepeque", "requiresContext": false },
+    { "alias": "zaca", "districtId": "la-paz/zacatecoluca", "requiresContext": false },
+    { "alias": "sensunte", "districtId": "cabanas/sensuntepeque", "requiresContext": false },
+    { "alias": "ilobasco", "districtId": "cabanas/ilobasco", "requiresContext": false },
+    { "alias": "antiguo", "districtId": "la-libertad/antiguo-cuscatlan", "requiresContext": true }
+  ]
+}

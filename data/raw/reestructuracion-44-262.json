@@ -1,0 +1,2284 @@
+{
+  "source": "Decreto Legislativo No. 762 — Ley Especial para la Reestructuración Municipal",
+  "sourceUrl": "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/4194112C-1F6E-4E24-808E-9854A3D081AD.pdf",
+  "diarioOficial": "D.O. N° 110, Tomo N° 439, 14 de junio de 2023",
+  "effectiveDate": "2024-05-01",
+  "retrievedAt": "2026-12-24",
+  "sourceFile": "sources/ley-reestructuracion-municipal-dl762.pdf",
+  "note": "Distribución departamento → municipio (44) → distrito (262) extraída del Art. 1 de la ley. Los códigos CAT-008 y CAT-013 se incorporan por cruce validado contra el xlsx oficial del MH V1.1; los nombres completos de distrito provienen de la ley y cat008Name conserva la abreviatura oficial del CAT-008.",
+  "counts": {
+    "departments": 14,
+    "municipalities": 44,
+    "districts": 262
+  },
+  "departments": [
+    {
+      "code": "01",
+      "name": "Ahuachapán",
+      "slug": "ahuachapan",
+      "cabeceraDepartamental": "Ahuachapán Centro",
+      "capitalDistrictId": "ahuachapan/ahuachapan",
+      "municipalities": [
+        {
+          "code": "13",
+          "name": "Ahuachapán Norte",
+          "slug": "ahuachapan-norte",
+          "districts": [
+            {
+              "code": "03",
+              "name": "Atiquizaya",
+              "cat008Name": "ATIQUIZAYA",
+              "id": "ahuachapan/atiquizaya",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "05",
+              "name": "El Refugio",
+              "cat008Name": "EL REFUGIO",
+              "id": "ahuachapan/el-refugio",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "09",
+              "name": "San Lorenzo",
+              "cat008Name": "SAN LORENZO",
+              "id": "ahuachapan/san-lorenzo",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "12",
+              "name": "Turín",
+              "cat008Name": "TURÍN",
+              "id": "ahuachapan/turin",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "14",
+          "name": "Ahuachapán Centro",
+          "slug": "ahuachapan-centro",
+          "districts": [
+            {
+              "code": "01",
+              "name": "Ahuachapán",
+              "cat008Name": "AHUACHAPÁN",
+              "id": "ahuachapan/ahuachapan",
+              "isDepartmentCapital": true
+            },
+            {
+              "code": "02",
+              "name": "Apaneca",
+              "cat008Name": "APANECA",
+              "id": "ahuachapan/apaneca",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "04",
+              "name": "Concepción de Ataco",
+              "cat008Name": "CONCEPCIÓN DE ATACO",
+              "id": "ahuachapan/concepcion-de-ataco",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "11",
+              "name": "Tacuba",
+              "cat008Name": "TACUBA",
+              "id": "ahuachapan/tacuba",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "15",
+          "name": "Ahuachapán Sur",
+          "slug": "ahuachapan-sur",
+          "districts": [
+            {
+              "code": "06",
+              "name": "Guaymango",
+              "cat008Name": "GUAYMANGO",
+              "id": "ahuachapan/guaymango",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "07",
+              "name": "Jujutla",
+              "cat008Name": "JUJUTLA",
+              "id": "ahuachapan/jujutla",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "08",
+              "name": "San Francisco Menéndez",
+              "cat008Name": "SAN FRANCISCO MENÉNDEZ",
+              "id": "ahuachapan/san-francisco-menendez",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "10",
+              "name": "San Pedro Puxtla",
+              "cat008Name": "SAN PEDRO PUXTLA",
+              "id": "ahuachapan/san-pedro-puxtla",
+              "isDepartmentCapital": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "02",
+      "name": "Santa Ana",
+      "slug": "santa-ana",
+      "cabeceraDepartamental": "Santa Ana Centro",
+      "capitalDistrictId": "santa-ana/santa-ana",
+      "municipalities": [
+        {
+          "code": "14",
+          "name": "Santa Ana Norte",
+          "slug": "santa-ana-norte",
+          "districts": [
+            {
+              "code": "06",
+              "name": "Masahuat",
+              "cat008Name": "MASAHUAT",
+              "id": "santa-ana/masahuat",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "07",
+              "name": "Metapán",
+              "cat008Name": "METAPÁN",
+              "id": "santa-ana/metapan",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "11",
+              "name": "Santa Rosa Guachipilín",
+              "cat008Name": "STA ROSA GUACHI",
+              "id": "santa-ana/santa-rosa-guachipilin",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "13",
+              "name": "Texistepeque",
+              "cat008Name": "TEXISTEPEQUE",
+              "id": "santa-ana/texistepeque",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "15",
+          "name": "Santa Ana Centro",
+          "slug": "santa-ana-centro",
+          "districts": [
+            {
+              "code": "10",
+              "name": "Santa Ana",
+              "cat008Name": "SANTA ANA",
+              "id": "santa-ana/santa-ana",
+              "isDepartmentCapital": true
+            }
+          ]
+        },
+        {
+          "code": "16",
+          "name": "Santa Ana Este",
+          "slug": "santa-ana-este",
+          "districts": [
+            {
+              "code": "02",
+              "name": "Coatepeque",
+              "cat008Name": "COATEPEQUE",
+              "id": "santa-ana/coatepeque",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "04",
+              "name": "El Congo",
+              "cat008Name": "EL CONGO",
+              "id": "santa-ana/el-congo",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "17",
+          "name": "Santa Ana Oeste",
+          "slug": "santa-ana-oeste",
+          "districts": [
+            {
+              "code": "01",
+              "name": "Candelaria de la Frontera",
+              "cat008Name": "CANDELARIA DE LA FRONTERA",
+              "id": "santa-ana/candelaria-de-la-frontera",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "03",
+              "name": "Chalchuapa",
+              "cat008Name": "CHALCHUAPA",
+              "id": "santa-ana/chalchuapa",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "05",
+              "name": "El Porvenir",
+              "cat008Name": "EL PORVENIR",
+              "id": "santa-ana/el-porvenir",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "08",
+              "name": "San Antonio Pajonal",
+              "cat008Name": "SAN ANTONIO PAJONAL",
+              "id": "santa-ana/san-antonio-pajonal",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "09",
+              "name": "San Sebastián Salitrillo",
+              "cat008Name": "SAN SEBASTIÁN SALITRILLO",
+              "id": "santa-ana/san-sebastian-salitrillo",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "12",
+              "name": "Santiago de La Frontera",
+              "cat008Name": "STGO D LA FRONT",
+              "id": "santa-ana/santiago-de-la-frontera",
+              "isDepartmentCapital": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "03",
+      "name": "Sonsonate",
+      "slug": "sonsonate",
+      "cabeceraDepartamental": "Sonsonate Centro",
+      "capitalDistrictId": "sonsonate/sonsonate",
+      "municipalities": [
+        {
+          "code": "17",
+          "name": "Sonsonate Norte",
+          "slug": "sonsonate-norte",
+          "districts": [
+            {
+              "code": "07",
+              "name": "Juayua",
+              "cat008Name": "JUAYÚA",
+              "id": "sonsonate/juayua",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "08",
+              "name": "Nahuizalco",
+              "cat008Name": "NAHUIZALCO",
+              "id": "sonsonate/nahuizalco",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "10",
+              "name": "Salcoatitán",
+              "cat008Name": "SALCOATITÁN",
+              "id": "sonsonate/salcoatitan",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "13",
+              "name": "Santa Catarina Masahuat",
+              "cat008Name": "STA C MASAHUAT",
+              "id": "sonsonate/santa-catarina-masahuat",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "18",
+          "name": "Sonsonate Centro",
+          "slug": "sonsonate-centro",
+          "districts": [
+            {
+              "code": "15",
+              "name": "Sonsonate",
+              "cat008Name": "SONSONATE",
+              "id": "sonsonate/sonsonate",
+              "isDepartmentCapital": true
+            },
+            {
+              "code": "16",
+              "name": "Sonzacate",
+              "cat008Name": "SONZACATE",
+              "id": "sonsonate/sonzacate",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "09",
+              "name": "Nahulingo",
+              "cat008Name": "NAHULINGO",
+              "id": "sonsonate/nahulingo",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "11",
+              "name": "San Antonio del Monte",
+              "cat008Name": "SAN ANTONIO DEL MONTE",
+              "id": "sonsonate/san-antonio-del-monte",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "14",
+              "name": "Santo Domingo de Guzmán",
+              "cat008Name": "SANTO DOMINGO GUZMÁN",
+              "id": "sonsonate/santo-domingo-de-guzman",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "19",
+          "name": "Sonsonate Este",
+          "slug": "sonsonate-este",
+          "districts": [
+            {
+              "code": "06",
+              "name": "Izalco",
+              "cat008Name": "IZALCO",
+              "id": "sonsonate/izalco",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "02",
+              "name": "Armenia",
+              "cat008Name": "ARMENIA",
+              "id": "sonsonate/armenia",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "03",
+              "name": "Caluco",
+              "cat008Name": "CALUCO",
+              "id": "sonsonate/caluco",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "12",
+              "name": "San Julián",
+              "cat008Name": "SAN JULIÁN",
+              "id": "sonsonate/san-julian",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "04",
+              "name": "Cuisnahuat",
+              "cat008Name": "CUISNAHUAT",
+              "id": "sonsonate/cuisnahuat",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "05",
+              "name": "Santa Isabel Ishuatán",
+              "cat008Name": "STA I ISHUATAN",
+              "id": "sonsonate/santa-isabel-ishuatan",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "20",
+          "name": "Sonsonate Oeste",
+          "slug": "sonsonate-oeste",
+          "districts": [
+            {
+              "code": "01",
+              "name": "Acajutla",
+              "cat008Name": "ACAJUTLA",
+              "id": "sonsonate/acajutla",
+              "isDepartmentCapital": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "04",
+      "name": "Chalatenango",
+      "slug": "chalatenango",
+      "cabeceraDepartamental": "Chalatenango Sur",
+      "capitalDistrictId": "chalatenango/chalatenango",
+      "municipalities": [
+        {
+          "code": "34",
+          "name": "Chalatenango Norte",
+          "slug": "chalatenango-norte",
+          "districts": [
+            {
+              "code": "12",
+              "name": "La Palma",
+              "cat008Name": "LA PALMA",
+              "id": "chalatenango/la-palma",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "04",
+              "name": "Citalá",
+              "cat008Name": "CITALÁ",
+              "id": "chalatenango/citala",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "25",
+              "name": "San Ignacio",
+              "cat008Name": "SAN IGNACIO",
+              "id": "chalatenango/san-ignacio",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "35",
+          "name": "Chalatenango Centro",
+          "slug": "chalatenango-centro",
+          "districts": [
+            {
+              "code": "16",
+              "name": "Nueva Concepción",
+              "cat008Name": "NVA CONCEPCIÓN",
+              "id": "chalatenango/nueva-concepcion",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "33",
+              "name": "Tejutla",
+              "cat008Name": "TEJUTLA",
+              "id": "chalatenango/tejutla",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "13",
+              "name": "La Reina",
+              "cat008Name": "LA REINA",
+              "id": "chalatenango/la-reina",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "01",
+              "name": "Agua Caliente",
+              "cat008Name": "AGUA CALIENTE",
+              "id": "chalatenango/agua-caliente",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "08",
+              "name": "Dulce Nombre de María",
+              "cat008Name": "DULCE NOM MARÍA",
+              "id": "chalatenango/dulce-nombre-de-maria",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "10",
+              "name": "El Paraíso",
+              "cat008Name": "EL PARAÍSO",
+              "id": "chalatenango/el-paraiso",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "22",
+              "name": "San Fernando",
+              "cat008Name": "SAN FERNANDO",
+              "id": "chalatenango/san-fernando",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "24",
+              "name": "San Francisco Morazán",
+              "cat008Name": "SAN FRANCISCO MORAZÁN",
+              "id": "chalatenango/san-francisco-morazan",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "31",
+              "name": "San Rafael",
+              "cat008Name": "SAN RAFAEL",
+              "id": "chalatenango/san-rafael",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "32",
+              "name": "Santa Rita",
+              "cat008Name": "SANTA RITA",
+              "id": "chalatenango/santa-rita",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "36",
+          "name": "Chalatenango Sur",
+          "slug": "chalatenango-sur",
+          "districts": [
+            {
+              "code": "07",
+              "name": "Chalatenango",
+              "cat008Name": "CHALATENANGO",
+              "id": "chalatenango/chalatenango",
+              "isDepartmentCapital": true
+            },
+            {
+              "code": "02",
+              "name": "Arcatao",
+              "cat008Name": "ARCATAO",
+              "id": "chalatenango/arcatao",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "03",
+              "name": "Azacualpa",
+              "cat008Name": "AZACUALPA",
+              "id": "chalatenango/azacualpa",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "05",
+              "name": "Comalapa",
+              "cat008Name": "COMALAPA",
+              "id": "chalatenango/comalapa",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "06",
+              "name": "Concepción Quezaltepeque",
+              "cat008Name": "CONCEPCIÓN QUEZALTEPEQUE",
+              "id": "chalatenango/concepcion-quezaltepeque",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "09",
+              "name": "El Carrizal",
+              "cat008Name": "EL CARRIZAL",
+              "id": "chalatenango/el-carrizal",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "11",
+              "name": "La Laguna",
+              "cat008Name": "LA LAGUNA",
+              "id": "chalatenango/la-laguna",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "14",
+              "name": "Las Vueltas",
+              "cat008Name": "LAS VUELTAS",
+              "id": "chalatenango/las-vueltas",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "15",
+              "name": "Nombre de Jesús",
+              "cat008Name": "NOMBRE DE JESUS",
+              "id": "chalatenango/nombre-de-jesus",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "17",
+              "name": "Nueva Trinidad",
+              "cat008Name": "NUEVA TRINIDAD",
+              "id": "chalatenango/nueva-trinidad",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "18",
+              "name": "Ojos de Agua",
+              "cat008Name": "OJOS DE AGUA",
+              "id": "chalatenango/ojos-de-agua",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "19",
+              "name": "Potonico",
+              "cat008Name": "POTONICO",
+              "id": "chalatenango/potonico",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "20",
+              "name": "San Antonio de La Cruz",
+              "cat008Name": "SAN ANT LA CRUZ",
+              "id": "chalatenango/san-antonio-de-la-cruz",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "21",
+              "name": "San Antonio Los Ranchos",
+              "cat008Name": "SAN ANT RANCHOS",
+              "id": "chalatenango/san-antonio-los-ranchos",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "23",
+              "name": "San Francisco Lempa",
+              "cat008Name": "SAN FRANCISCO LEMPA",
+              "id": "chalatenango/san-francisco-lempa",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "26",
+              "name": "San Isidro Labrador",
+              "cat008Name": "SAN I LABRADOR",
+              "id": "chalatenango/san-isidro-labrador",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "27",
+              "name": "San José Cancasque",
+              "cat008Name": "SAN J CANCASQUE",
+              "id": "chalatenango/san-jose-cancasque",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "30",
+              "name": "San Miguel de Mercedes",
+              "cat008Name": "SN MIG MERCEDES",
+              "id": "chalatenango/san-miguel-de-mercedes",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "28",
+              "name": "San José Las Flores",
+              "cat008Name": "SAN JOSE FLORES",
+              "id": "chalatenango/san-jose-las-flores",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "29",
+              "name": "San Luis del Carmen",
+              "cat008Name": "SAN LUIS CARMEN",
+              "id": "chalatenango/san-luis-del-carmen",
+              "isDepartmentCapital": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "05",
+      "name": "La Libertad",
+      "slug": "la-libertad",
+      "cabeceraDepartamental": "La Libertad Sur",
+      "capitalDistrictId": "la-libertad/santa-tecla",
+      "municipalities": [
+        {
+          "code": "23",
+          "name": "La Libertad Norte",
+          "slug": "la-libertad-norte",
+          "districts": [
+            {
+              "code": "12",
+              "name": "Quezaltepeque",
+              "cat008Name": "QUEZALTEPEQUE",
+              "id": "la-libertad/quezaltepeque",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "16",
+              "name": "San Matías",
+              "cat008Name": "SAN MATÍAS",
+              "id": "la-libertad/san-matias",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "17",
+              "name": "San Pablo Tacachico",
+              "cat008Name": "SAN P TACACHICO",
+              "id": "la-libertad/san-pablo-tacachico",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "24",
+          "name": "La Libertad Centro",
+          "slug": "la-libertad-centro",
+          "districts": [
+            {
+              "code": "15",
+              "name": "San Juan Opico",
+              "cat008Name": "SAN JUAN OPICO",
+              "id": "la-libertad/san-juan-opico",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "02",
+              "name": "Ciudad Arce",
+              "cat008Name": "CIUDAD ARCE",
+              "id": "la-libertad/ciudad-arce",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "25",
+          "name": "La Libertad Oeste",
+          "slug": "la-libertad-oeste",
+          "districts": [
+            {
+              "code": "03",
+              "name": "Colón",
+              "cat008Name": "COLON",
+              "id": "la-libertad/colon",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "07",
+              "name": "Jayaque",
+              "cat008Name": "JAYAQUE",
+              "id": "la-libertad/jayaque",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "13",
+              "name": "Sacacoyo",
+              "cat008Name": "SACACOYO",
+              "id": "la-libertad/sacacoyo",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "21",
+              "name": "Tepecoyo",
+              "cat008Name": "TEPECOYO",
+              "id": "la-libertad/tepecoyo",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "19",
+              "name": "Talnique",
+              "cat008Name": "TALNIQUE",
+              "id": "la-libertad/talnique",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "26",
+          "name": "La Libertad Este",
+          "slug": "la-libertad-este",
+          "districts": [
+            {
+              "code": "01",
+              "name": "Antiguo Cuscatlán",
+              "cat008Name": "ANTGO CUSCATLÁN",
+              "id": "la-libertad/antiguo-cuscatlan",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "06",
+              "name": "Huizúcar",
+              "cat008Name": "HUIZÚCAR",
+              "id": "la-libertad/huizucar",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "10",
+              "name": "Nuevo Cuscatlán",
+              "cat008Name": "NUEVO CUSCATLÁN",
+              "id": "la-libertad/nuevo-cuscatlan",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "14",
+              "name": "San José Villanueva",
+              "cat008Name": "SN J VILLANUEVA",
+              "id": "la-libertad/san-jose-villanueva",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "22",
+              "name": "Zaragoza",
+              "cat008Name": "ZARAGOZA",
+              "id": "la-libertad/zaragoza",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "27",
+          "name": "La Libertad Costa",
+          "slug": "la-libertad-costa",
+          "districts": [
+            {
+              "code": "05",
+              "name": "Chiltiupán",
+              "cat008Name": "CHILTIUPAN",
+              "id": "la-libertad/chiltiupan",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "08",
+              "name": "Jicalapa",
+              "cat008Name": "JICALAPA",
+              "id": "la-libertad/jicalapa",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "09",
+              "name": "La Libertad",
+              "cat008Name": "LA LIBERTAD",
+              "id": "la-libertad/la-libertad",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "18",
+              "name": "Tamanique",
+              "cat008Name": "TAMANIQUE",
+              "id": "la-libertad/tamanique",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "20",
+              "name": "Teotepeque",
+              "cat008Name": "TEOTEPEQUE",
+              "id": "la-libertad/teotepeque",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "28",
+          "name": "La Libertad Sur",
+          "slug": "la-libertad-sur",
+          "districts": [
+            {
+              "code": "04",
+              "name": "Comasagua",
+              "cat008Name": "COMASAGUA",
+              "id": "la-libertad/comasagua",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "11",
+              "name": "Santa Tecla",
+              "cat008Name": "SANTA TECLA",
+              "id": "la-libertad/santa-tecla",
+              "isDepartmentCapital": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "06",
+      "name": "San Salvador",
+      "slug": "san-salvador",
+      "cabeceraDepartamental": "San Salvador Centro",
+      "capitalDistrictId": "san-salvador/san-salvador",
+      "municipalities": [
+        {
+          "code": "20",
+          "name": "San Salvador Norte",
+          "slug": "san-salvador-norte",
+          "districts": [
+            {
+              "code": "01",
+              "name": "Aguilares",
+              "cat008Name": "AGUILARES",
+              "id": "san-salvador/aguilares",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "05",
+              "name": "El Paisnal",
+              "cat008Name": "EL PAISNAL",
+              "id": "san-salvador/el-paisnal",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "06",
+              "name": "Guazapa",
+              "cat008Name": "GUAZAPA",
+              "id": "san-salvador/guazapa",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "21",
+          "name": "San Salvador Oeste",
+          "slug": "san-salvador-oeste",
+          "districts": [
+            {
+              "code": "02",
+              "name": "Apopa",
+              "cat008Name": "APOPA",
+              "id": "san-salvador/apopa",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "09",
+              "name": "Nejapa",
+              "cat008Name": "NEJAPA",
+              "id": "san-salvador/nejapa",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "22",
+          "name": "San Salvador Este",
+          "slug": "san-salvador-este",
+          "districts": [
+            {
+              "code": "07",
+              "name": "Ilopango",
+              "cat008Name": "ILOPANGO",
+              "id": "san-salvador/ilopango",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "13",
+              "name": "San Martín",
+              "cat008Name": "SAN MARTIN",
+              "id": "san-salvador/san-martin",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "17",
+              "name": "Soyapango",
+              "cat008Name": "SOYAPANGO",
+              "id": "san-salvador/soyapango",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "18",
+              "name": "Tonacatepeque",
+              "cat008Name": "TONACATEPEQUE",
+              "id": "san-salvador/tonacatepeque",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "23",
+          "name": "San Salvador Centro",
+          "slug": "san-salvador-centro",
+          "districts": [
+            {
+              "code": "03",
+              "name": "Ayutuxtepeque",
+              "cat008Name": "AYUTUXTEPEQUE",
+              "id": "san-salvador/ayutuxtepeque",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "08",
+              "name": "Mejicanos",
+              "cat008Name": "MEJICANOS",
+              "id": "san-salvador/mejicanos",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "14",
+              "name": "San Salvador",
+              "cat008Name": "SAN SALVADOR",
+              "id": "san-salvador/san-salvador",
+              "isDepartmentCapital": true
+            },
+            {
+              "code": "04",
+              "name": "Cuscatancingo",
+              "cat008Name": "CUSCATANCINGO",
+              "id": "san-salvador/cuscatancingo",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "19",
+              "name": "Ciudad Delgado",
+              "cat008Name": "CIUDAD DELGADO",
+              "id": "san-salvador/ciudad-delgado",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "24",
+          "name": "San Salvador Sur",
+          "slug": "san-salvador-sur",
+          "districts": [
+            {
+              "code": "10",
+              "name": "Panchimalco",
+              "cat008Name": "PANCHIMALCO",
+              "id": "san-salvador/panchimalco",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "11",
+              "name": "Rosario de Mora",
+              "cat008Name": "ROSARIO DE MORA",
+              "id": "san-salvador/rosario-de-mora",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "12",
+              "name": "San Marcos",
+              "cat008Name": "SAN MARCOS",
+              "id": "san-salvador/san-marcos",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "16",
+              "name": "Santo Tomás",
+              "cat008Name": "SANTO TOMAS",
+              "id": "san-salvador/santo-tomas",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "15",
+              "name": "Santiago Texacuangos",
+              "cat008Name": "STG TEXACUANGOS",
+              "id": "san-salvador/santiago-texacuangos",
+              "isDepartmentCapital": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "07",
+      "name": "Cuscatlán",
+      "slug": "cuscatlan",
+      "cabeceraDepartamental": "Cuscatlán Sur",
+      "capitalDistrictId": "cuscatlan/cojutepeque",
+      "municipalities": [
+        {
+          "code": "17",
+          "name": "Cuscatlán Norte",
+          "slug": "cuscatlan-norte",
+          "districts": [
+            {
+              "code": "15",
+              "name": "Suchitoto",
+              "cat008Name": "SUCHITOTO",
+              "id": "cuscatlan/suchitoto",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "09",
+              "name": "San José Guayabal",
+              "cat008Name": "SAN J GUAYABAL",
+              "id": "cuscatlan/san-jose-guayabal",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "06",
+              "name": "Oratorio de Concepción",
+              "cat008Name": "ORAT CONCEPCIÓN",
+              "id": "cuscatlan/oratorio-de-concepcion",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "07",
+              "name": "San Bartolomé Perulapía",
+              "cat008Name": "SAN B PERULAPIA",
+              "id": "cuscatlan/san-bartolome-perulapia",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "10",
+              "name": "San Pedro Perulapán",
+              "cat008Name": "SAN P PERULAPÁN",
+              "id": "cuscatlan/san-pedro-perulapan",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "18",
+          "name": "Cuscatlán Sur",
+          "slug": "cuscatlan-sur",
+          "districts": [
+            {
+              "code": "02",
+              "name": "Cojutepeque",
+              "cat008Name": "COJUTEPEQUE",
+              "id": "cuscatlan/cojutepeque",
+              "isDepartmentCapital": true
+            },
+            {
+              "code": "11",
+              "name": "San Rafael Cedros",
+              "cat008Name": "SAN RAF CEDROS",
+              "id": "cuscatlan/san-rafael-cedros",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "01",
+              "name": "Candelaria",
+              "cat008Name": "CANDELARIA",
+              "id": "cuscatlan/candelaria",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "05",
+              "name": "Monte San Juan",
+              "cat008Name": "MONTE SAN JUAN",
+              "id": "cuscatlan/monte-san-juan",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "03",
+              "name": "El Carmen",
+              "cat008Name": "EL CARMEN",
+              "id": "cuscatlan/el-carmen",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "08",
+              "name": "San Cristobal",
+              "cat008Name": "SAN CRISTÓBAL",
+              "id": "cuscatlan/san-cristobal",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "14",
+              "name": "Santa Cruz Michapa",
+              "cat008Name": "STA C MICHAPA",
+              "id": "cuscatlan/santa-cruz-michapa",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "12",
+              "name": "San Ramón",
+              "cat008Name": "SAN RAMON",
+              "id": "cuscatlan/san-ramon",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "04",
+              "name": "El Rosario",
+              "cat008Name": "EL ROSARIO",
+              "id": "cuscatlan/el-rosario",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "13",
+              "name": "Santa Cruz Analquito",
+              "cat008Name": "STA C ANALQUITO",
+              "id": "cuscatlan/santa-cruz-analquito",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "16",
+              "name": "Tenancingo",
+              "cat008Name": "TENANCINGO",
+              "id": "cuscatlan/tenancingo",
+              "isDepartmentCapital": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "08",
+      "name": "La Paz",
+      "slug": "la-paz",
+      "cabeceraDepartamental": "La Paz Este",
+      "capitalDistrictId": "la-paz/zacatecoluca",
+      "municipalities": [
+        {
+          "code": "23",
+          "name": "La Paz Oeste",
+          "slug": "la-paz-oeste",
+          "districts": [
+            {
+              "code": "01",
+              "name": "Cuyultitan",
+              "cat008Name": "CUYULTITÁN",
+              "id": "la-paz/cuyultitan",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "05",
+              "name": "Olocuilta",
+              "cat008Name": "OLOCUILTA",
+              "id": "la-paz/olocuilta",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "11",
+              "name": "San Juan Talpa",
+              "cat008Name": "SAN JUAN TALPA",
+              "id": "la-paz/san-juan-talpa",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "13",
+              "name": "San Luis Talpa",
+              "cat008Name": "SAN LUIS TALPA",
+              "id": "la-paz/san-luis-talpa",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "15",
+              "name": "San Pedro Masahuat",
+              "cat008Name": "SAN PEDRO MASAHUAT",
+              "id": "la-paz/san-pedro-masahuat",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "20",
+              "name": "Tapalhuaca",
+              "cat008Name": "TAPALHUACA",
+              "id": "la-paz/tapalhuaca",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "09",
+              "name": "San Francisco Chinameca",
+              "cat008Name": "SN FCO CHINAMEC",
+              "id": "la-paz/san-francisco-chinameca",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "24",
+          "name": "La Paz Centro",
+          "slug": "la-paz-centro",
+          "districts": [
+            {
+              "code": "02",
+              "name": "El Rosario",
+              "cat008Name": "EL ROSARIO",
+              "id": "la-paz/el-rosario",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "03",
+              "name": "Jerusalén",
+              "cat008Name": "JERUSALÉN",
+              "id": "la-paz/jerusalen",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "04",
+              "name": "Mercedes La Ceiba",
+              "cat008Name": "MERCED LA CEIBA",
+              "id": "la-paz/mercedes-la-ceiba",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "06",
+              "name": "Paraíso de Osorio",
+              "cat008Name": "PARAÍSO OSORIO",
+              "id": "la-paz/paraiso-de-osorio",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "07",
+              "name": "San Antonio Masahuat",
+              "cat008Name": "SN ANT MASAHUAT",
+              "id": "la-paz/san-antonio-masahuat",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "08",
+              "name": "San Emigdio",
+              "cat008Name": "SAN EMIGDIO",
+              "id": "la-paz/san-emigdio",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "12",
+              "name": "San Juan Tepezontes",
+              "cat008Name": "SAN JUAN TEPEZONTES",
+              "id": "la-paz/san-juan-tepezontes",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "22",
+              "name": "San Luís La Herradura",
+              "cat008Name": "SN LUIS LA HERR",
+              "id": "la-paz/san-luis-la-herradura",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "14",
+              "name": "San Miguel Tepezontes",
+              "cat008Name": "SAN MIGUEL TEPEZONTES",
+              "id": "la-paz/san-miguel-tepezontes",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "16",
+              "name": "San Pedro Nonualco",
+              "cat008Name": "SAN PEDRO NONUALCO",
+              "id": "la-paz/san-pedro-nonualco",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "18",
+              "name": "Santa María Ostuma",
+              "cat008Name": "STA MA OSTUMA",
+              "id": "la-paz/santa-maria-ostuma",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "19",
+              "name": "Santiago Nonualco",
+              "cat008Name": "STGO NONUALCO",
+              "id": "la-paz/santiago-nonualco",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "25",
+          "name": "La Paz Este",
+          "slug": "la-paz-este",
+          "districts": [
+            {
+              "code": "10",
+              "name": "San Juan Nonualco",
+              "cat008Name": "SAN J NONUALCO",
+              "id": "la-paz/san-juan-nonualco",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "17",
+              "name": "San Rafael Obrajuelo",
+              "cat008Name": "SAN R OBRAJUELO",
+              "id": "la-paz/san-rafael-obrajuelo",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "21",
+              "name": "Zacatecoluca",
+              "cat008Name": "ZACATECOLUCA",
+              "id": "la-paz/zacatecoluca",
+              "isDepartmentCapital": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "09",
+      "name": "Cabañas",
+      "slug": "cabanas",
+      "cabeceraDepartamental": "Cabañas Este",
+      "capitalDistrictId": "cabanas/sensuntepeque",
+      "municipalities": [
+        {
+          "code": "10",
+          "name": "Cabañas Este",
+          "slug": "cabanas-este",
+          "districts": [
+            {
+              "code": "06",
+              "name": "Sensuntepeque",
+              "cat008Name": "SENSUNTEPEQUE",
+              "id": "cabanas/sensuntepeque",
+              "isDepartmentCapital": true
+            },
+            {
+              "code": "08",
+              "name": "Victoria",
+              "cat008Name": "VICTORIA",
+              "id": "cabanas/victoria",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "09",
+              "name": "Dolores",
+              "cat008Name": "DOLORES",
+              "id": "cabanas/dolores",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "02",
+              "name": "Guacotecti",
+              "cat008Name": "GUACOTECTI",
+              "id": "cabanas/guacotecti",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "05",
+              "name": "San Isidro",
+              "cat008Name": "SAN ISIDRO",
+              "id": "cabanas/san-isidro",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "11",
+          "name": "Cabañas Oeste",
+          "slug": "cabanas-oeste",
+          "districts": [
+            {
+              "code": "03",
+              "name": "Ilobasco",
+              "cat008Name": "ILOBASCO",
+              "id": "cabanas/ilobasco",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "07",
+              "name": "Tejutepeque",
+              "cat008Name": "TEJUTEPEQUE",
+              "id": "cabanas/tejutepeque",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "04",
+              "name": "Jutiapa",
+              "cat008Name": "JUTIAPA",
+              "id": "cabanas/jutiapa",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "01",
+              "name": "Cinquera",
+              "cat008Name": "CINQUERA",
+              "id": "cabanas/cinquera",
+              "isDepartmentCapital": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "10",
+      "name": "San Vicente",
+      "slug": "san-vicente",
+      "cabeceraDepartamental": "San Vicente Sur",
+      "capitalDistrictId": "san-vicente/san-vicente",
+      "municipalities": [
+        {
+          "code": "14",
+          "name": "San Vicente Norte",
+          "slug": "san-vicente-norte",
+          "districts": [
+            {
+              "code": "01",
+              "name": "Apastepeque",
+              "cat008Name": "APASTEPEQUE",
+              "id": "san-vicente/apastepeque",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "04",
+              "name": "Santa Clara",
+              "cat008Name": "SANTA CLARA",
+              "id": "san-vicente/santa-clara",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "07",
+              "name": "San Ildefonso",
+              "cat008Name": "SAN ILDEFONSO",
+              "id": "san-vicente/san-ildefonso",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "06",
+              "name": "San Esteban Catarina",
+              "cat008Name": "SN EST CATARINA",
+              "id": "san-vicente/san-esteban-catarina",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "09",
+              "name": "San Sebastián",
+              "cat008Name": "SAN SEBASTIÁN",
+              "id": "san-vicente/san-sebastian",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "08",
+              "name": "San Lorenzo",
+              "cat008Name": "SAN LORENZO",
+              "id": "san-vicente/san-lorenzo",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "05",
+              "name": "Santo Domingo",
+              "cat008Name": "SANTO DOMINGO",
+              "id": "san-vicente/santo-domingo",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "15",
+          "name": "San Vicente Sur",
+          "slug": "san-vicente-sur",
+          "districts": [
+            {
+              "code": "10",
+              "name": "San Vicente",
+              "cat008Name": "SAN VICENTE",
+              "id": "san-vicente/san-vicente",
+              "isDepartmentCapital": true
+            },
+            {
+              "code": "02",
+              "name": "Guadalupe",
+              "cat008Name": "GUADALUPE",
+              "id": "san-vicente/guadalupe",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "13",
+              "name": "Verapaz",
+              "cat008Name": "VERAPAZ",
+              "id": "san-vicente/verapaz",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "12",
+              "name": "Tepetitán",
+              "cat008Name": "TEPETITÁN",
+              "id": "san-vicente/tepetitan",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "11",
+              "name": "Tecoluca",
+              "cat008Name": "TECOLUCA",
+              "id": "san-vicente/tecoluca",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "03",
+              "name": "San Cayetano Istepeque",
+              "cat008Name": "SAN CAY ISTEPEQ",
+              "id": "san-vicente/san-cayetano-istepeque",
+              "isDepartmentCapital": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "11",
+      "name": "Usulután",
+      "slug": "usulutan",
+      "cabeceraDepartamental": "Usulután Este",
+      "capitalDistrictId": "usulutan/usulutan",
+      "municipalities": [
+        {
+          "code": "24",
+          "name": "Usulután Norte",
+          "slug": "usulutan-norte",
+          "districts": [
+            {
+              "code": "21",
+              "name": "Santiago de María",
+              "cat008Name": "STGO DE MARÍA",
+              "id": "usulutan/santiago-de-maria",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "01",
+              "name": "Alegría",
+              "cat008Name": "ALEGRÍA",
+              "id": "usulutan/alegria",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "02",
+              "name": "Berlín",
+              "cat008Name": "BERLÍN",
+              "id": "usulutan/berlin",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "11",
+              "name": "Mercedes Umaña",
+              "cat008Name": "MERCEDES UMAÑA",
+              "id": "usulutan/mercedes-umana",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "09",
+              "name": "Jucuapa",
+              "cat008Name": "JUCUAPA",
+              "id": "usulutan/jucuapa",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "05",
+              "name": "El triunfo",
+              "cat008Name": "EL TRIUNFO",
+              "id": "usulutan/el-triunfo",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "07",
+              "name": "Estanzuelas",
+              "cat008Name": "ESTANZUELAS",
+              "id": "usulutan/estanzuelas",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "16",
+              "name": "San Buenaventura",
+              "cat008Name": "SN BUENAVENTURA",
+              "id": "usulutan/san-buenaventura",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "12",
+              "name": "Nueva Granada",
+              "cat008Name": "NUEVA GRANADA",
+              "id": "usulutan/nueva-granada",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "25",
+          "name": "Usulután Este",
+          "slug": "usulutan-este",
+          "districts": [
+            {
+              "code": "23",
+              "name": "Usulután",
+              "cat008Name": "USULUTÁN",
+              "id": "usulutan/usulutan",
+              "isDepartmentCapital": true
+            },
+            {
+              "code": "10",
+              "name": "Jucuarán",
+              "cat008Name": "JUCUARÁN",
+              "id": "usulutan/jucuaran",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "17",
+              "name": "San Dionisio",
+              "cat008Name": "SAN DIONISIO",
+              "id": "usulutan/san-dionisio",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "04",
+              "name": "Concepción Batres",
+              "cat008Name": "CONCEP BATRES",
+              "id": "usulutan/concepcion-batres",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "20",
+              "name": "Santa María",
+              "cat008Name": "SANTA MARÍA",
+              "id": "usulutan/santa-maria",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "13",
+              "name": "Ozatlán",
+              "cat008Name": "OZATLÁN",
+              "id": "usulutan/ozatlan",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "22",
+              "name": "Tecapán",
+              "cat008Name": "TECAPÁN",
+              "id": "usulutan/tecapan",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "18",
+              "name": "Santa Elena",
+              "cat008Name": "SANTA ELENA",
+              "id": "usulutan/santa-elena",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "03",
+              "name": "California",
+              "cat008Name": "CALIFORNIA",
+              "id": "usulutan/california",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "06",
+              "name": "Ereguayquín",
+              "cat008Name": "EREGUAYQUÍN",
+              "id": "usulutan/ereguayquin",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "26",
+          "name": "Usulután Oeste",
+          "slug": "usulutan-oeste",
+          "districts": [
+            {
+              "code": "08",
+              "name": "Jiquilisco",
+              "cat008Name": "JIQUILISCO",
+              "id": "usulutan/jiquilisco",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "14",
+              "name": "Puerto El Triunfo",
+              "cat008Name": "PTO EL TRIUNFO",
+              "id": "usulutan/puerto-el-triunfo",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "15",
+              "name": "San Agustín",
+              "cat008Name": "SAN AGUSTÍN",
+              "id": "usulutan/san-agustin",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "19",
+              "name": "San Francisco Javier",
+              "cat008Name": "SAN FCO JAVIER",
+              "id": "usulutan/san-francisco-javier",
+              "isDepartmentCapital": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "12",
+      "name": "San Miguel",
+      "slug": "san-miguel",
+      "cabeceraDepartamental": "San Miguel Centro",
+      "capitalDistrictId": "san-miguel/san-miguel",
+      "municipalities": [
+        {
+          "code": "21",
+          "name": "San Miguel Norte",
+          "slug": "san-miguel-norte",
+          "districts": [
+            {
+              "code": "02",
+              "name": "Ciudad Barrios",
+              "cat008Name": "CIUDAD BARRIOS",
+              "id": "san-miguel/ciudad-barrios",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "19",
+              "name": "Sesori",
+              "cat008Name": "SESORI",
+              "id": "san-miguel/sesori",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "11",
+              "name": "Nuevo Edén de San Juan",
+              "cat008Name": "NVO EDÉN S JUAN",
+              "id": "san-miguel/nuevo-eden-de-san-juan",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "14",
+              "name": "San Gerardo",
+              "cat008Name": "SAN GERARDO",
+              "id": "san-miguel/san-gerardo",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "16",
+              "name": "San Luis de La Reina",
+              "cat008Name": "SAN LUIS REINA",
+              "id": "san-miguel/san-luis-de-la-reina",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "01",
+              "name": "Carolina",
+              "cat008Name": "CAROLINA",
+              "id": "san-miguel/carolina",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "13",
+              "name": "San Antonio del Mosco",
+              "cat008Name": "SAN ANT D MOSCO",
+              "id": "san-miguel/san-antonio-del-mosco",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "04",
+              "name": "Chapeltique",
+              "cat008Name": "CHAPELTIQUE",
+              "id": "san-miguel/chapeltique",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "22",
+          "name": "San Miguel Centro",
+          "slug": "san-miguel-centro",
+          "districts": [
+            {
+              "code": "17",
+              "name": "San Miguel",
+              "cat008Name": "SAN MIGUEL",
+              "id": "san-miguel/san-miguel",
+              "isDepartmentCapital": true
+            },
+            {
+              "code": "03",
+              "name": "Comacarán",
+              "cat008Name": "COMACARÁN",
+              "id": "san-miguel/comacaran",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "20",
+              "name": "Uluazapa",
+              "cat008Name": "ULUAZAPA",
+              "id": "san-miguel/uluazapa",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "09",
+              "name": "Moncagua",
+              "cat008Name": "MONCAGUA",
+              "id": "san-miguel/moncagua",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "12",
+              "name": "Quelepa",
+              "cat008Name": "QUELEPA",
+              "id": "san-miguel/quelepa",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "06",
+              "name": "Chirilagua",
+              "cat008Name": "CHIRILAGUA",
+              "id": "san-miguel/chirilagua",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "23",
+          "name": "San Miguel Oeste",
+          "slug": "san-miguel-oeste",
+          "districts": [
+            {
+              "code": "05",
+              "name": "Chinameca",
+              "cat008Name": "CHINAMECA",
+              "id": "san-miguel/chinameca",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "10",
+              "name": "Nueva Guadalupe",
+              "cat008Name": "NUEVA GUADALUPE",
+              "id": "san-miguel/nueva-guadalupe",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "08",
+              "name": "Lolotique",
+              "cat008Name": "LOLOTIQUE",
+              "id": "san-miguel/lolotique",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "15",
+              "name": "San Jorge",
+              "cat008Name": "SAN JORGE",
+              "id": "san-miguel/san-jorge",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "18",
+              "name": "San Rafael Oriente",
+              "cat008Name": "SAN RAF ORIENTE",
+              "id": "san-miguel/san-rafael-oriente",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "07",
+              "name": "El Tránsito",
+              "cat008Name": "EL TRANSITO",
+              "id": "san-miguel/el-transito",
+              "isDepartmentCapital": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "13",
+      "name": "Morazán",
+      "slug": "morazan",
+      "cabeceraDepartamental": "Morazán Sur",
+      "capitalDistrictId": "morazan/san-francisco-gotera",
+      "municipalities": [
+        {
+          "code": "27",
+          "name": "Morazán Norte",
+          "slug": "morazan-norte",
+          "districts": [
+            {
+              "code": "01",
+              "name": "Arambala",
+              "cat008Name": "ARAMBALA",
+              "id": "morazan/arambala",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "02",
+              "name": "Cacaopera",
+              "cat008Name": "CACAOPERA",
+              "id": "morazan/cacaopera",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "03",
+              "name": "Corinto",
+              "cat008Name": "CORINTO",
+              "id": "morazan/corinto",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "07",
+              "name": "El Rosario",
+              "cat008Name": "EL ROSARIO",
+              "id": "morazan/el-rosario",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "10",
+              "name": "Joateca",
+              "cat008Name": "JOATECA",
+              "id": "morazan/joateca",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "11",
+              "name": "Jocoaitique",
+              "cat008Name": "JOCOAITIQUE",
+              "id": "morazan/jocoaitique",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "14",
+              "name": "Meanguera",
+              "cat008Name": "MEANGUERA",
+              "id": "morazan/meanguera",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "16",
+              "name": "Perquín",
+              "cat008Name": "PERQUÍN",
+              "id": "morazan/perquin",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "18",
+              "name": "San Fernando",
+              "cat008Name": "SAN FERNANDO",
+              "id": "morazan/san-fernando",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "20",
+              "name": "San Isidro",
+              "cat008Name": "SAN ISIDRO",
+              "id": "morazan/san-isidro",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "24",
+              "name": "Torola",
+              "cat008Name": "TOROLA",
+              "id": "morazan/torola",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "28",
+          "name": "Morazán Sur",
+          "slug": "morazan-sur",
+          "districts": [
+            {
+              "code": "04",
+              "name": "Chilanga",
+              "cat008Name": "CHILANGA",
+              "id": "morazan/chilanga",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "05",
+              "name": "Delicias de Concepción",
+              "cat008Name": "DELIC DE CONCEP",
+              "id": "morazan/delicias-de-concepcion",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "06",
+              "name": "El Divisadero",
+              "cat008Name": "EL DIVISADERO",
+              "id": "morazan/el-divisadero",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "08",
+              "name": "Gualococti",
+              "cat008Name": "GUALOCOCTI",
+              "id": "morazan/gualococti",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "09",
+              "name": "Guatajiagua",
+              "cat008Name": "GUATAJIAGUA",
+              "id": "morazan/guatajiagua",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "12",
+              "name": "Jocoro",
+              "cat008Name": "JOCORO",
+              "id": "morazan/jocoro",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "13",
+              "name": "Lolotiquillo",
+              "cat008Name": "LOLOTIQUILLO",
+              "id": "morazan/lolotiquillo",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "15",
+              "name": "Osicala",
+              "cat008Name": "OSICALA",
+              "id": "morazan/osicala",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "17",
+              "name": "San Carlos",
+              "cat008Name": "SAN CARLOS",
+              "id": "morazan/san-carlos",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "19",
+              "name": "San Francisco Gotera",
+              "cat008Name": "SAN FCO GOTERA",
+              "id": "morazan/san-francisco-gotera",
+              "isDepartmentCapital": true
+            },
+            {
+              "code": "21",
+              "name": "San Simón",
+              "cat008Name": "SAN SIMÓN",
+              "id": "morazan/san-simon",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "22",
+              "name": "Sensembra",
+              "cat008Name": "SENSEMBRA",
+              "id": "morazan/sensembra",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "23",
+              "name": "Sociedad",
+              "cat008Name": "SOCIEDAD",
+              "id": "morazan/sociedad",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "25",
+              "name": "Yamabal",
+              "cat008Name": "YAMABAL",
+              "id": "morazan/yamabal",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "26",
+              "name": "Yoloaiquín",
+              "cat008Name": "YOLOAIQUÍN",
+              "id": "morazan/yoloaiquin",
+              "isDepartmentCapital": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "14",
+      "name": "La Unión",
+      "slug": "la-union",
+      "cabeceraDepartamental": "La Unión Sur",
+      "capitalDistrictId": "la-union/la-union",
+      "municipalities": [
+        {
+          "code": "19",
+          "name": "La Unión Norte",
+          "slug": "la-union-norte",
+          "districts": [
+            {
+              "code": "01",
+              "name": "Anamorós",
+              "cat008Name": "ANAMOROS",
+              "id": "la-union/anamoros",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "02",
+              "name": "Bolivar",
+              "cat008Name": "BOLÍVAR",
+              "id": "la-union/bolivar",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "03",
+              "name": "Concepción de Oriente",
+              "cat008Name": "CONCEP DE OTE",
+              "id": "la-union/concepcion-de-oriente",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "06",
+              "name": "El Sauce",
+              "cat008Name": "EL SAUCE",
+              "id": "la-union/el-sauce",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "09",
+              "name": "Lislique",
+              "cat008Name": "LISLIQUE",
+              "id": "la-union/lislique",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "11",
+              "name": "Nueva Esparta",
+              "cat008Name": "NUEVA ESPARTA",
+              "id": "la-union/nueva-esparta",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "12",
+              "name": "Pasaquina",
+              "cat008Name": "PASAQUINA",
+              "id": "la-union/pasaquina",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "13",
+              "name": "Polorós",
+              "cat008Name": "POLORÓS",
+              "id": "la-union/poloros",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "15",
+              "name": "San José La Fuente",
+              "cat008Name": "SAN JOSE",
+              "id": "la-union/san-jose-la-fuente",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "16",
+              "name": "Santa Rosa de Lima",
+              "cat008Name": "SANTA ROSA LIMA",
+              "id": "la-union/santa-rosa-de-lima",
+              "isDepartmentCapital": false
+            }
+          ]
+        },
+        {
+          "code": "20",
+          "name": "La Unión Sur",
+          "slug": "la-union-sur",
+          "districts": [
+            {
+              "code": "04",
+              "name": "Conchagua",
+              "cat008Name": "CONCHAGUA",
+              "id": "la-union/conchagua",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "05",
+              "name": "El Carmen",
+              "cat008Name": "EL CARMEN",
+              "id": "la-union/el-carmen",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "07",
+              "name": "Intipucá",
+              "cat008Name": "INTIPUCÁ",
+              "id": "la-union/intipuca",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "08",
+              "name": "La Unión",
+              "cat008Name": "LA UNIÓN",
+              "id": "la-union/la-union",
+              "isDepartmentCapital": true
+            },
+            {
+              "code": "10",
+              "name": "Meanguera del Golfo",
+              "cat008Name": "MEANG DEL GOLFO",
+              "id": "la-union/meanguera-del-golfo",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "14",
+              "name": "San Alejo",
+              "cat008Name": "SAN ALEJO",
+              "id": "la-union/san-alejo",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "17",
+              "name": "Yayantique",
+              "cat008Name": "YAYANTIQUE",
+              "id": "la-union/yayantique",
+              "isDepartmentCapital": false
+            },
+            {
+              "code": "18",
+              "name": "Yucuaiquín",
+              "cat008Name": "YUCUAIQUÍN",
+              "id": "la-union/yucuaiquin",
+              "isDepartmentCapital": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

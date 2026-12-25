@@ -1,0 +1,49 @@
+{
+  "name": "dir-sv-cli",
+  "version": "0.1.0",
+  "description": "CLI for dir-sv: parse, migrate, validate and lookup Salvadoran addresses.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JaimeRiot/dir-sv.git"
+  },
+  "homepage": "https://github.com/JaimeRiot/dir-sv#readme",
+  "bugs": {
+    "url": "https://github.com/JaimeRiot/dir-sv/issues"
+  },
+  "keywords": [
+    "el-salvador",
+    "dte",
+    "hacienda",
+    "address-parser",
+    "cat-012",
+    "cat-013",
+    "cat-008",
+    "address",
+    "postal",
+    "parser",
+    "normalization",
+    "municipios",
+    "cli"
+  ],
+  "type": "module",
+  "bin": {
+    "dir-sv": "./dist/bin.js"
+  },
+  "files": [
+    "dist",
+    "!dist/*.map",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup"
+  },
+  "dependencies": {
+    "csv-parse": "^6.1.0",
+    "dir-sv": "workspace:*"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

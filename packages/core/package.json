@@ -1,0 +1,57 @@
+{
+  "name": "dir-sv",
+  "version": "0.1.0",
+  "description": "Deterministic parsing, normalization, validation and migration of Salvadoran postal addresses (zero runtime dependencies).",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JaimeRiot/dir-sv.git"
+  },
+  "homepage": "https://github.com/JaimeRiot/dir-sv#readme",
+  "bugs": {
+    "url": "https://github.com/JaimeRiot/dir-sv/issues"
+  },
+  "keywords": [
+    "el-salvador",
+    "dte",
+    "hacienda",
+    "address-parser",
+    "cat-012",
+    "cat-013",
+    "cat-008",
+    "address",
+    "postal",
+    "parser",
+    "normalization",
+    "municipios"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "!dist/*.map",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

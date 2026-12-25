@@ -1,0 +1,2758 @@
+[
+  {
+    "id": "amss-gen-001",
+    "input": "Colonia Escalón, Avenida El Espino, Casa #14-B, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "14",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Escalón"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "El Espino",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-002",
+    "input": "Residencial Los Sueños, Avenida Independencia, Polígono 14, Casa 22-A, Ilopango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Independencia",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "polygon": "Polígono 14",
+      "unit": {
+        "type": "Casa",
+        "value": "22-A"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-003",
+    "input": "Urbanización Las Palmas, Avenida 79 Norte, Callejón El Amate, Casa #3-B, Soyapango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "17",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Urbanización",
+        "name": "Las Palmas"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "79",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "passage": {
+        "type": "Callejón",
+        "value": "El Amate"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-004",
+    "input": "Colonia Las Flores, Avenida 1ª Norte Bis, Etapa III, Apto. 204, Nivel 2, Mejicanos, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "08",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "stage": "Etapa 3",
+      "unit": {
+        "type": "Apartamento",
+        "value": "204",
+        "level": "Nivel 2"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-005",
+    "input": "Barrio San José, Avenida El Espino, ref: junto al mercado, Casa #8, Apopa, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "21",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "San José"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "El Espino",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "reference": "ref: junto al mercado",
+      "unit": {
+        "type": "Casa",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-006",
+    "input": "Colonia Centro, Avenida Independencia, y Calle 4ª Oriente, #2, Cuscatancingo, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "04",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Independencia",
+          "cardinal": null,
+          "kilometer": null
+        },
+        {
+          "type": "Calle",
+          "name": "4ª",
+          "cardinal": "Oriente",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 2,
+      "areaType": "urban",
+      "unit": {
+        "type": "Casa",
+        "value": "2"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-007",
+    "input": "Lotificación Las Palmeras, Avenida 79 Norte, Oficina 5, Ciudad Delgado, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "19",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Lotificación",
+        "name": "Las Palmeras"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "79",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "unit": {
+        "type": "Oficina",
+        "value": "5"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-008",
+    "input": "Condominio El Roble, Avenida 1ª Norte Bis, Grupo 12, Casa 14-B, Ayutuxtepeque, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Condominio",
+        "name": "El Roble"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "polygon": "Grupo 12",
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-009",
+    "input": "Comunidad Los Pinos, Avenida El Espino, Pasaje Los Pinos, Casa #22-A, San Marcos, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "24",
+      "districtCode": "12",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Comunidad",
+        "name": "Los Pinos"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "El Espino",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "passage": {
+        "type": "Pasaje",
+        "value": "Los Pinos"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "22-A"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-010",
+    "input": "Reparto La Esperanza, Avenida Independencia, 2da Etapa, Local 3-B, San Martín, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "13",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Reparto",
+        "name": "La Esperanza"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Independencia",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "stage": "Etapa 2",
+      "unit": {
+        "type": "Local",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-011",
+    "input": "Colonia Miramonte, Avenida 79 Norte, frente a la iglesia, Casa #204, Nejapa, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "21",
+      "districtCode": "09",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Miramonte"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "79",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "reference": "frente a la iglesia",
+      "unit": {
+        "type": "Casa",
+        "value": "204"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-012",
+    "input": "Residencial Los Ángeles, Avenida 1ª Norte Bis, y Bulevar Los Próceres, #8, Tonacatepeque, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "18",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Ángeles"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        },
+        {
+          "type": "Bulevar",
+          "name": "Los Próceres",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 2,
+      "areaType": "urban",
+      "unit": {
+        "type": "Casa",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-013",
+    "input": "Colonia Escalón, Avenida El Espino, Bodega 2, Panchimalco, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "24",
+      "districtCode": "10",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Escalón"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "El Espino",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "unit": {
+        "type": "Bodega",
+        "value": "2"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-014",
+    "input": "Residencial Los Sueños, Avenida Independencia, Block 5, Oficina 5, Rosario de Mora, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "24",
+      "districtCode": "11",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Independencia",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "polygon": "Block 5",
+      "unit": {
+        "type": "Oficina",
+        "value": "5"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-015",
+    "input": "Urbanización Las Palmas, Avenida 79 Norte, Callejón El Amate, Casa #14-B, Santa Tecla, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "28",
+      "districtCode": "11",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Urbanización",
+        "name": "Las Palmas"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "79",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "passage": {
+        "type": "Callejón",
+        "value": "El Amate"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-016",
+    "input": "Colonia Las Flores, Avenida 1ª Norte Bis, Etapa III, Casa 22-A, Antiguo Cuscatlán, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "26",
+      "districtCode": "01",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "stage": "Etapa 3",
+      "unit": {
+        "type": "Casa",
+        "value": "22-A"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-017",
+    "input": "Barrio San José, Avenida El Espino, contiguo al parque central, Casa #3-B, Nuevo Cuscatlán, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "26",
+      "districtCode": "10",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "San José"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "El Espino",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "reference": "contiguo al parque central",
+      "unit": {
+        "type": "Casa",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-018",
+    "input": "Colonia Centro, Avenida Independencia, y Calle 4ª Oriente, #204, Zaragoza, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "26",
+      "districtCode": "22",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Independencia",
+          "cardinal": null,
+          "kilometer": null
+        },
+        {
+          "type": "Calle",
+          "name": "4ª",
+          "cardinal": "Oriente",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 2,
+      "areaType": "urban",
+      "unit": {
+        "type": "Casa",
+        "value": "204"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-019",
+    "input": "Lotificación Las Palmeras, Avenida 79 Norte, Lote 8, San José Villanueva, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "26",
+      "districtCode": "14",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Lotificación",
+        "name": "Las Palmeras"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "79",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "unit": {
+        "type": "Lote",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-020",
+    "input": "Condominio El Roble, Avenida 1ª Norte Bis, Polígono 14, Bodega 2, Huizúcar, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "26",
+      "districtCode": "06",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Condominio",
+        "name": "El Roble"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "polygon": "Polígono 14",
+      "unit": {
+        "type": "Bodega",
+        "value": "2"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-021",
+    "input": "Comunidad Los Pinos, Avenida El Espino, Pasaje Los Pinos, Casa #5, Quezaltepeque, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "23",
+      "districtCode": "12",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Comunidad",
+        "name": "Los Pinos"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "El Espino",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "passage": {
+        "type": "Pasaje",
+        "value": "Los Pinos"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "5"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-022",
+    "input": "Reparto La Esperanza, Avenida Independencia, 2da Etapa, Casa 14-B, San Juan Opico, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "24",
+      "districtCode": "15",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Reparto",
+        "name": "La Esperanza"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Independencia",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "stage": "Etapa 2",
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-023",
+    "input": "Colonia Miramonte, Avenida 79 Norte, a media cuadra de la farmacia, Casa #22-A, Ciudad Arce, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "24",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Miramonte"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "79",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "reference": "a media cuadra de la farmacia",
+      "unit": {
+        "type": "Casa",
+        "value": "22-A"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-024",
+    "input": "Residencial Los Ángeles, Avenida 1ª Norte Bis, y Bulevar Los Próceres, #3-B, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "14",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Ángeles"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        },
+        {
+          "type": "Bulevar",
+          "name": "Los Próceres",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 2,
+      "areaType": "urban",
+      "unit": {
+        "type": "Casa",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-025",
+    "input": "Colonia Escalón, Avenida El Espino, Apto. 204, Nivel 2, Ilopango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Escalón"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "El Espino",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "unit": {
+        "type": "Apartamento",
+        "value": "204",
+        "level": "Nivel 2"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-026",
+    "input": "Residencial Los Sueños, Avenida Independencia, Grupo 12, Lote 8, Soyapango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "17",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Independencia",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "polygon": "Grupo 12",
+      "unit": {
+        "type": "Lote",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-027",
+    "input": "Urbanización Las Palmas, Avenida 79 Norte, Callejón El Amate, Casa #2, Mejicanos, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "08",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Urbanización",
+        "name": "Las Palmas"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "79",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "passage": {
+        "type": "Callejón",
+        "value": "El Amate"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "2"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-028",
+    "input": "Colonia Las Flores, Avenida 1ª Norte Bis, Etapa III, Oficina 5, Apopa, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "21",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "stage": "Etapa 3",
+      "unit": {
+        "type": "Oficina",
+        "value": "5"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-029",
+    "input": "Barrio San José, Avenida El Espino, al costado norte de la plaza, Casa #14-B, Cuscatancingo, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "04",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "San José"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "El Espino",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "reference": "al costado norte de la plaza",
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-030",
+    "input": "Colonia Centro, Avenida Independencia, y Calle 4ª Oriente, #22-A, Ciudad Delgado, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "19",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Independencia",
+          "cardinal": null,
+          "kilometer": null
+        },
+        {
+          "type": "Calle",
+          "name": "4ª",
+          "cardinal": "Oriente",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 2,
+      "areaType": "urban",
+      "unit": {
+        "type": "Casa",
+        "value": "22-A"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-031",
+    "input": "Lotificación Las Palmeras, Avenida 79 Norte, Local 3-B, Ayutuxtepeque, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Lotificación",
+        "name": "Las Palmeras"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "79",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "unit": {
+        "type": "Local",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-032",
+    "input": "Condominio El Roble, Avenida 1ª Norte Bis, Block 5, Apto. 204, Nivel 2, San Marcos, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "24",
+      "districtCode": "12",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Condominio",
+        "name": "El Roble"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "polygon": "Block 5",
+      "unit": {
+        "type": "Apartamento",
+        "value": "204",
+        "level": "Nivel 2"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-033",
+    "input": "Comunidad Los Pinos, Avenida El Espino, Pasaje Los Pinos, Casa #8, San Martín, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "13",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Comunidad",
+        "name": "Los Pinos"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "El Espino",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "passage": {
+        "type": "Pasaje",
+        "value": "Los Pinos"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-034",
+    "input": "Reparto La Esperanza, Avenida Independencia, 2da Etapa, Bodega 2, Nejapa, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "21",
+      "districtCode": "09",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Reparto",
+        "name": "La Esperanza"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Independencia",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "stage": "Etapa 2",
+      "unit": {
+        "type": "Bodega",
+        "value": "2"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-035",
+    "input": "Colonia Miramonte, Avenida 79 Norte, ref: junto al mercado, Casa #5, Tonacatepeque, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "18",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Miramonte"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "79",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "reference": "ref: junto al mercado",
+      "unit": {
+        "type": "Casa",
+        "value": "5"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-036",
+    "input": "Residencial Los Ángeles, Avenida 1ª Norte Bis, y Bulevar Los Próceres, #14-B, Panchimalco, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "24",
+      "districtCode": "10",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Ángeles"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        },
+        {
+          "type": "Bulevar",
+          "name": "Los Próceres",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 2,
+      "areaType": "urban",
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-037",
+    "input": "Colonia Escalón, Avenida El Espino, Casa #22-A, Rosario de Mora, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "24",
+      "districtCode": "11",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Escalón"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "El Espino",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "unit": {
+        "type": "Casa",
+        "value": "22-A"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-038",
+    "input": "Residencial Los Sueños, Avenida Independencia, Polígono 14, Local 3-B, Santa Tecla, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "28",
+      "districtCode": "11",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Independencia",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "polygon": "Polígono 14",
+      "unit": {
+        "type": "Local",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-039",
+    "input": "Urbanización Las Palmas, Avenida 79 Norte, Callejón El Amate, Casa #204, Antiguo Cuscatlán, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "26",
+      "districtCode": "01",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Urbanización",
+        "name": "Las Palmas"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "79",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "passage": {
+        "type": "Callejón",
+        "value": "El Amate"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "204"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-040",
+    "input": "Colonia Las Flores, Avenida 1ª Norte Bis, Etapa III, Lote 8, Nuevo Cuscatlán, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "26",
+      "districtCode": "10",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "stage": "Etapa 3",
+      "unit": {
+        "type": "Lote",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-041",
+    "input": "Barrio San José, Avenida El Espino, frente a la iglesia, Casa #2, Zaragoza, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "26",
+      "districtCode": "22",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "San José"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "El Espino",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "reference": "frente a la iglesia",
+      "unit": {
+        "type": "Casa",
+        "value": "2"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-042",
+    "input": "Colonia Centro, Avenida Independencia, y Calle 4ª Oriente, #5, San José Villanueva, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "26",
+      "districtCode": "14",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Independencia",
+          "cardinal": null,
+          "kilometer": null
+        },
+        {
+          "type": "Calle",
+          "name": "4ª",
+          "cardinal": "Oriente",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 2,
+      "areaType": "urban",
+      "unit": {
+        "type": "Casa",
+        "value": "5"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-043",
+    "input": "Lotificación Las Palmeras, Avenida 79 Norte, Casa #14-B, Huizúcar, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "26",
+      "districtCode": "06",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Lotificación",
+        "name": "Las Palmeras"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "79",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-044",
+    "input": "Condominio El Roble, Avenida 1ª Norte Bis, Grupo 12, Casa 22-A, Quezaltepeque, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "23",
+      "districtCode": "12",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Condominio",
+        "name": "El Roble"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "polygon": "Grupo 12",
+      "unit": {
+        "type": "Casa",
+        "value": "22-A"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-045",
+    "input": "Comunidad Los Pinos, Avenida El Espino, Pasaje Los Pinos, Casa #3-B, San Juan Opico, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "24",
+      "districtCode": "15",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Comunidad",
+        "name": "Los Pinos"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "El Espino",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "passage": {
+        "type": "Pasaje",
+        "value": "Los Pinos"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-046",
+    "input": "Reparto La Esperanza, Avenida Independencia, 2da Etapa, Apto. 204, Nivel 2, Ciudad Arce, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "24",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Reparto",
+        "name": "La Esperanza"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Independencia",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "stage": "Etapa 2",
+      "unit": {
+        "type": "Apartamento",
+        "value": "204",
+        "level": "Nivel 2"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-047",
+    "input": "Colonia Miramonte, Avenida 79 Norte, contiguo al parque central, Casa #8, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "14",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Miramonte"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "79",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "reference": "contiguo al parque central",
+      "unit": {
+        "type": "Casa",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-048",
+    "input": "Residencial Los Ángeles, Avenida 1ª Norte Bis, y Bulevar Los Próceres, #2, Ilopango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Ángeles"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        },
+        {
+          "type": "Bulevar",
+          "name": "Los Próceres",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 2,
+      "areaType": "urban",
+      "unit": {
+        "type": "Casa",
+        "value": "2"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-049",
+    "input": "Colonia Escalón, Avenida El Espino, Oficina 5, Soyapango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "17",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Escalón"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "El Espino",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "unit": {
+        "type": "Oficina",
+        "value": "5"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-050",
+    "input": "Residencial Los Sueños, Avenida Independencia, Block 5, Casa 14-B, Mejicanos, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "08",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "Independencia",
+          "cardinal": null,
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "polygon": "Block 5",
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-051",
+    "input": "Urbanización Las Palmas, Avenida 79 Norte, Callejón El Amate, Casa #22-A, Apopa, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "21",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Urbanización",
+        "name": "Las Palmas"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "79",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "passage": {
+        "type": "Callejón",
+        "value": "El Amate"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "22-A"
+      }
+    }
+  },
+  {
+    "id": "amss-gen-052",
+    "input": "Colonia Las Flores, Avenida 1ª Norte Bis, Etapa III, Local 3-B, Cuscatancingo, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "04",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "areaType": "urban",
+      "stage": "Etapa 3",
+      "unit": {
+        "type": "Local",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-001",
+    "input": "Colonia Las Flores, 1ra Av. Norte, Casa #10, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "14",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Casa",
+        "value": "10"
+      },
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-002",
+    "input": "Colonia Las Flores, 2da Calle Poniente, Casa #11, Ilopango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "streets": [
+        {
+          "type": "Calle",
+          "name": "2ª",
+          "cardinal": "Poniente",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Casa",
+        "value": "11"
+      },
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-003",
+    "input": "Colonia Las Flores, 3ra Av. Sur, Casa #12, Soyapango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "17",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "3ª",
+          "cardinal": "Sur",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Casa",
+        "value": "12"
+      },
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-004",
+    "input": "Colonia Las Flores, 9a Calle Pte., Casa #13, Mejicanos, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "08",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "streets": [
+        {
+          "type": "Calle",
+          "name": "9ª",
+          "cardinal": "Poniente",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Casa",
+        "value": "13"
+      },
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-005",
+    "input": "Colonia Las Flores, 1° Av. Norte Bis, Casa #14, Apopa, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "21",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "1ª",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Casa",
+        "value": "14"
+      },
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-006",
+    "input": "Colonia Las Flores, 4ª Cll. Ote., Casa #15, Cuscatancingo, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "04",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "streets": [
+        {
+          "type": "Calle",
+          "name": "4ª",
+          "cardinal": "Oriente",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Casa",
+        "value": "15"
+      },
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-007",
+    "input": "Colonia Las Flores, 25 Av. Sur, Casa #16, Ciudad Delgado, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "19",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "25",
+          "cardinal": "Sur",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Casa",
+        "value": "16"
+      },
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-008",
+    "input": "Colonia Las Flores, 15 Av. Nte. Bis, Casa #17, Ayutuxtepeque, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "streets": [
+        {
+          "type": "Avenida",
+          "name": "15",
+          "cardinal": "Norte",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Casa",
+        "value": "17"
+      },
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-009",
+    "input": "Colonia Las Flores, 7a Calle Oriente, Casa #18, San Marcos, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "24",
+      "districtCode": "12",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "streets": [
+        {
+          "type": "Calle",
+          "name": "7ª",
+          "cardinal": "Oriente",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Casa",
+        "value": "18"
+      },
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-010",
+    "input": "Colonia Las Flores, 12 Calle Pte., Casa #19, San Martín, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "13",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "streets": [
+        {
+          "type": "Calle",
+          "name": "12",
+          "cardinal": "Poniente",
+          "kilometer": null
+        }
+      ],
+      "streetCount": 1,
+      "unit": {
+        "type": "Casa",
+        "value": "19"
+      },
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-011",
+    "input": "Calle El Mirador esq. Avenida El Espino, #20, Santa Tecla, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "28",
+      "districtCode": "11",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "streetCount": 2,
+      "unit": {
+        "type": "Casa",
+        "value": "20"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-012",
+    "input": "Avenida Independencia y Calle Circunvalación, #21, Antiguo Cuscatlán, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "26",
+      "districtCode": "01",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "streetCount": 2,
+      "unit": {
+        "type": "Casa",
+        "value": "21"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-013",
+    "input": "Bulevar Los Próceres esquina Calle La Mascota, #22, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "14",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "streetCount": 2,
+      "unit": {
+        "type": "Casa",
+        "value": "22"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-014",
+    "input": "79 Av. Nte. y 9a Calle Pte., #23, Ilopango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "streetCount": 2,
+      "unit": {
+        "type": "Casa",
+        "value": "23"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-015",
+    "input": "Avenida 1ª Norte e Calle 4ª Oriente, #24, Soyapango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "17",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "streetCount": 2,
+      "unit": {
+        "type": "Casa",
+        "value": "24"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-016",
+    "input": "Prolongación Masferrer Norte esq. Bulevar Merliot, #25, Mejicanos, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "08",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "streetCount": 2,
+      "unit": {
+        "type": "Casa",
+        "value": "25"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-017",
+    "input": "Calle El Mirador esq. El Espino, #26, Apopa, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "21",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "streetCount": 2,
+      "unit": {
+        "type": "Casa",
+        "value": "26"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-018",
+    "input": "Avenida Independencia y Circunvalación, #27, Cuscatancingo, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "04",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "streetCount": 2,
+      "unit": {
+        "type": "Casa",
+        "value": "27"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-019",
+    "input": "Colonia Escalón, Etapa IV, Casa #30, Ciudad Delgado, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "19",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Escalón"
+      },
+      "stage": "Etapa 4",
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-020",
+    "input": "Urbanización Las Palmas, Fase 2, Casa #31, Ayutuxtepeque, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Urbanización",
+        "name": "Las Palmas"
+      },
+      "stage": "Etapa 2",
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-021",
+    "input": "Residencial Los Sueños, II Etapa, Casa #32, San Marcos, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "24",
+      "districtCode": "12",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "stage": "Etapa 2",
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-022",
+    "input": "Colonia Las Flores, 3ra Etapa, Casa #33, San Martín, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "13",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Las Flores"
+      },
+      "stage": "Etapa 3",
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-023",
+    "input": "Colonia Escalón, Residencial Las Palmas, Casa #34, Santa Tecla, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "28",
+      "districtCode": "11",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Escalón"
+      },
+      "subSettlement": {
+        "type": "Residencial",
+        "name": "Las Palmas"
+      },
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-024",
+    "input": "Residencial Los Sueños, Condominio El Roble, Casa #35, Antiguo Cuscatlán, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "26",
+      "districtCode": "01",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Residencial",
+        "name": "Los Sueños"
+      },
+      "subSettlement": {
+        "type": "Condominio",
+        "name": "El Roble"
+      },
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-025",
+    "input": "Lotificación Las Palmeras, Etapa I, Casa #36, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "14",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Lotificación",
+        "name": "Las Palmeras"
+      },
+      "stage": "Etapa 1",
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-026",
+    "input": "Barrio San José, Fase 3, Casa #37, Ilopango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Barrio",
+        "name": "San José"
+      },
+      "stage": "Etapa 3",
+      "areaType": "urban"
+    }
+  },
+  {
+    "id": "amss-edge-027",
+    "input": "Polígono A-2, Casa #40, Soyapango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "17",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "polygon": "Polígono A-2",
+      "unit": {
+        "type": "Casa",
+        "value": "40"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-028",
+    "input": "Bl. 5, Casa #41, Mejicanos, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "08",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "polygon": "Block 5",
+      "unit": {
+        "type": "Casa",
+        "value": "41"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-029",
+    "input": "Blk D, Casa #42, Apopa, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "21",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "polygon": "Block D",
+      "unit": {
+        "type": "Casa",
+        "value": "42"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-030",
+    "input": "Mz. B, Casa #43, Cuscatancingo, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "04",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "polygon": "Manzana B",
+      "unit": {
+        "type": "Casa",
+        "value": "43"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-031",
+    "input": "Grupo 12, Casa #44, Ciudad Delgado, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "19",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "polygon": "Grupo 12",
+      "unit": {
+        "type": "Casa",
+        "value": "44"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-032",
+    "input": "Zona 4, Casa #45, Ayutuxtepeque, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "polygon": "Zona 4",
+      "unit": {
+        "type": "Casa",
+        "value": "45"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-033",
+    "input": "Pje #3 Norte, Casa #46, San Marcos, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "24",
+      "districtCode": "12",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "passage": {
+        "type": "Pasaje",
+        "value": "3 Norte"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "46"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-034",
+    "input": "Sda. 12, Casa #47, San Martín, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "13",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "passage": {
+        "type": "Senda",
+        "value": "12"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "47"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-035",
+    "input": "Callejón El Amate, Casa #48, Santa Tecla, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "28",
+      "districtCode": "11",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "passage": {
+        "type": "Callejón",
+        "value": "El Amate"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "48"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-036",
+    "input": "Colonia Centro, C. 14B, Antiguo Cuscatlán, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "26",
+      "districtCode": "01",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "unit": {
+        "type": "Casa",
+        "value": "14-B"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-037",
+    "input": "Colonia Centro, No. 5, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "14",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "unit": {
+        "type": "Casa",
+        "value": "5"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-038",
+    "input": "Colonia Centro, N° 12, Ilopango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "unit": {
+        "type": "Casa",
+        "value": "12"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-039",
+    "input": "Colonia Centro, Apt 4B, Soyapango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "17",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "unit": {
+        "type": "Apartamento",
+        "value": "4-B"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-040",
+    "input": "Colonia Centro, Apto. 204, Planta Baja, Mejicanos, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "08",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "unit": {
+        "type": "Apartamento",
+        "value": "204",
+        "level": "Planta Baja"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-041",
+    "input": "Colonia Centro, Bodega 2, Apopa, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "21",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "unit": {
+        "type": "Bodega",
+        "value": "2"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-042",
+    "input": "Colonia Centro, Oficina 3-B, Cuscatancingo, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "04",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "unit": {
+        "type": "Oficina",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-043",
+    "input": "Colonia Centro, Lote 8, Ciudad Delgado, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "19",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "unit": {
+        "type": "Lote",
+        "value": "8"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-044",
+    "input": "Colonia Centro, Local 3-B, Ayutuxtepeque, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "03",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "unit": {
+        "type": "Local",
+        "value": "3-B"
+      }
+    }
+  },
+  {
+    "id": "amss-edge-045",
+    "input": "Colonia Centro, Casa #50, frente al parque, San Marcos, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "24",
+      "districtCode": "12",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "50"
+      },
+      "reference": "frente al parque"
+    }
+  },
+  {
+    "id": "amss-edge-046",
+    "input": "Colonia Centro, Casa #51, contiguo al mercado, San Martín, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "13",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "51"
+      },
+      "reference": "contiguo al mercado"
+    }
+  },
+  {
+    "id": "amss-edge-047",
+    "input": "Colonia Centro, Casa #52, a la par de la iglesia, Santa Tecla, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "28",
+      "districtCode": "11",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "52"
+      },
+      "reference": "a la par de la iglesia"
+    }
+  },
+  {
+    "id": "amss-edge-048",
+    "input": "Colonia Centro, Casa #53, al costado norte de la plaza, Antiguo Cuscatlán, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "26",
+      "districtCode": "01",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "53"
+      },
+      "reference": "al costado norte de la plaza"
+    }
+  },
+  {
+    "id": "amss-edge-049",
+    "input": "Colonia Centro, Casa #54, antes de llegar a la esquina, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "14",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "54"
+      },
+      "reference": "antes de llegar a la esquina"
+    }
+  },
+  {
+    "id": "amss-edge-050",
+    "input": "Colonia Centro, Casa #55, a media cuadra de la farmacia, Ilopango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "55"
+      },
+      "reference": "a media cuadra de la farmacia"
+    }
+  },
+  {
+    "id": "amss-edge-051",
+    "input": "Colonia Centro, Casa #56, por el callejón, Soyapango, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "22",
+      "districtCode": "17",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "56"
+      },
+      "reference": "por el callejón"
+    }
+  },
+  {
+    "id": "amss-edge-052",
+    "input": "Colonia Centro, Casa #57, cerca de la escuela, Mejicanos, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "08",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "57"
+      },
+      "reference": "cerca de la escuela"
+    }
+  },
+  {
+    "id": "amss-edge-053",
+    "input": "Colonia Centro, Casa #58, esquina opuesta a la farmacia, Apopa, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "21",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact",
+      "settlement": {
+        "type": "Colonia",
+        "name": "Centro"
+      },
+      "unit": {
+        "type": "Casa",
+        "value": "58"
+      },
+      "reference": "esquina opuesta a la farmacia"
+    }
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "name": "dir-sv-monorepo",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JaimeRiot/dir-sv.git"
+  },
+  "homepage": "https://github.com/JaimeRiot/dir-sv",
+  "bugs": {
+    "url": "https://github.com/JaimeRiot/dir-sv/issues"
+  },
+  "keywords": [
+    "el-salvador",
+    "dte",
+    "hacienda",
+    "address-parser",
+    "cat-012",
+    "cat-013",
+    "address",
+    "parser",
+    "typescript",
+    "monorepo"
+  ],
+  "scripts": {
+    "catalog:build": "tsx scripts/build-catalog.ts",
+    "catalog:verify": "tsx scripts/build-catalog.ts --check",
+    "build": "pnpm -r --filter \"./packages/**\" build",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "size": "tsx scripts/check-size.ts",
+    "bench": "tsx benchmarks/parse.ts",
+    "report:accuracy": "tsx scripts/report-accuracy.ts",
+    "verify": "pnpm catalog:verify && pnpm typecheck && pnpm test && pnpm build && pnpm size"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@vitest/coverage-v8": "^3.2.0",
+    "esbuild": "^0.25.0",
+    "tsup": "^8.5.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}

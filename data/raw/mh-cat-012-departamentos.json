@@ -1,0 +1,72 @@
+{
+  "catalog": "CAT-012",
+  "name": "Departamento",
+  "id": "departamento",
+  "version": "1.1",
+  "sourceFile": "sources/mh-catalogo-v1.1.xlsx",
+  "sourceUrl": "https://factura.gob.sv/download/catalogo-actualizado-del-sistema-de-facturacion-version-1-2/?wpdmdl=5353",
+  "retrievedAt": "2026-12-24",
+  "note": "Extraído mecánicamente de la hoja Hoja1 del xlsx oficial del MH. Incluye la fila especial 00 (Otro / Para extranjeros).",
+  "entries": [
+    {
+      "code": "00",
+      "name": "Otro (Para extranjeros)"
+    },
+    {
+      "code": "01",
+      "name": "Ahuachapán"
+    },
+    {
+      "code": "02",
+      "name": "Santa Ana"
+    },
+    {
+      "code": "03",
+      "name": "Sonsonate"
+    },
+    {
+      "code": "04",
+      "name": "Chalatenango"
+    },
+    {
+      "code": "05",
+      "name": "La Libertad"
+    },
+    {
+      "code": "06",
+      "name": "San Salvador"
+    },
+    {
+      "code": "07",
+      "name": "Cuscatlán"
+    },
+    {
+      "code": "08",
+      "name": "La Paz"
+    },
+    {
+      "code": "09",
+      "name": "Cabañas"
+    },
+    {
+      "code": "10",
+      "name": "San Vicente"
+    },
+    {
+      "code": "11",
+      "name": "Usulután"
+    },
+    {
+      "code": "12",
+      "name": "San Miguel"
+    },
+    {
+      "code": "13",
+      "name": "Morazán"
+    },
+    {
+      "code": "14",
+      "name": "La Unión"
+    }
+  ]
+}

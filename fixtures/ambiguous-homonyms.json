@@ -1,0 +1,285 @@
+[
+  {
+    "id": "hom-gen-001",
+    "input": "San Isidro",
+    "expected": {
+      "ambiguous": true,
+      "mhDte": null,
+      "maxConfidence": 0.65,
+      "candidateCount": 2,
+      "warning": "TERRITORY_AMBIGUOUS"
+    }
+  },
+  {
+    "id": "hom-gen-002",
+    "input": "San Isidro, Cabañas",
+    "expected": {
+      "departmentCode": "09",
+      "municipalityCode": "10",
+      "districtCode": "05",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    }
+  },
+  {
+    "id": "hom-gen-003",
+    "input": "San Isidro",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "27",
+      "districtCode": "20",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    },
+    "options": {
+      "defaultDepartment": "Morazán"
+    }
+  },
+  {
+    "id": "hom-gen-004",
+    "input": "Ilopango, La Libertad",
+    "expected": {
+      "ambiguous": false,
+      "mhDte": null,
+      "warning": "CONFLICTING_DEPARTMENT_AND_DISTRICT"
+    }
+  },
+  {
+    "id": "hom-gen-005",
+    "input": "San Isidro, Morazán",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "27",
+      "districtCode": "20",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    }
+  },
+  {
+    "id": "hom-gen-006",
+    "input": "El Rosario, La Paz",
+    "expected": {
+      "departmentCode": "08",
+      "municipalityCode": "24",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    }
+  },
+  {
+    "id": "hom-gen-007",
+    "input": "El Rosario",
+    "expected": {
+      "ambiguous": true,
+      "mhDte": null,
+      "maxConfidence": 0.65,
+      "warning": "TERRITORY_AMBIGUOUS"
+    }
+  },
+  {
+    "id": "hom-gen-008",
+    "input": "Guadalupe, San Vicente",
+    "expected": {
+      "departmentCode": "10",
+      "municipalityCode": "15",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    }
+  },
+  {
+    "id": "hom-gen-009",
+    "input": "Calle San Antonio Abad, Colonia Santa Lucía, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "14",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    }
+  },
+  {
+    "id": "hom-gen-010",
+    "input": "Avenida Cuscatlán, Santa Tecla, La Libertad",
+    "expected": {
+      "departmentCode": "05",
+      "municipalityCode": "28",
+      "districtCode": "11",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    }
+  },
+  {
+    "id": "hom-edge-001",
+    "input": "El Rosario",
+    "expected": {
+      "ambiguous": true,
+      "mhDte": null,
+      "maxConfidence": 0.65,
+      "candidateCount": 3,
+      "warning": "TERRITORY_AMBIGUOUS"
+    }
+  },
+  {
+    "id": "hom-edge-002",
+    "input": "San Isidro",
+    "expected": {
+      "ambiguous": true,
+      "mhDte": null,
+      "maxConfidence": 0.65,
+      "candidateCount": 2,
+      "warning": "TERRITORY_AMBIGUOUS"
+    }
+  },
+  {
+    "id": "hom-edge-003",
+    "input": "Guadalupe",
+    "expected": {
+      "departmentCode": "10",
+      "municipalityCode": "15",
+      "districtCode": "02",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    }
+  },
+  {
+    "id": "hom-edge-004",
+    "input": "San Rafael",
+    "expected": {
+      "departmentCode": "04",
+      "municipalityCode": "35",
+      "districtCode": "31",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    }
+  },
+  {
+    "id": "hom-edge-005",
+    "input": "El Rosario, Cuscatlán",
+    "expected": {
+      "departmentCode": "07",
+      "municipalityCode": "18",
+      "districtCode": "04",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    }
+  },
+  {
+    "id": "hom-edge-006",
+    "input": "El Rosario",
+    "expected": {
+      "departmentCode": "13",
+      "municipalityCode": "27",
+      "districtCode": "07",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    },
+    "options": {
+      "defaultDepartment": "Morazán"
+    }
+  },
+  {
+    "id": "hom-edge-007",
+    "input": "San Isidro",
+    "expected": {
+      "departmentCode": "09",
+      "municipalityCode": "10",
+      "districtCode": "05",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    },
+    "options": {
+      "defaultDepartment": "Cabañas"
+    }
+  },
+  {
+    "id": "hom-edge-008",
+    "input": "Santa Tecla, San Salvador",
+    "expected": {
+      "ambiguous": false,
+      "mhDte": null,
+      "warning": "CONFLICTING_DEPARTMENT_AND_DISTRICT"
+    }
+  },
+  {
+    "id": "hom-edge-009",
+    "input": "Ilopango, La Libertad",
+    "expected": {
+      "ambiguous": false,
+      "mhDte": null,
+      "warning": "CONFLICTING_DEPARTMENT_AND_DISTRICT"
+    }
+  },
+  {
+    "id": "hom-edge-010",
+    "input": "San José",
+    "expected": {
+      "departmentCode": "14",
+      "municipalityCode": "19",
+      "districtCode": "15",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "alias"
+    }
+  },
+  {
+    "id": "hom-edge-011",
+    "input": "San Antonio",
+    "expected": {
+      "mhDte": null,
+      "warning": "TERRITORY_NOT_FOUND"
+    }
+  },
+  {
+    "id": "hom-edge-012",
+    "input": "San Francisco",
+    "expected": {
+      "mhDte": null,
+      "warning": "TERRITORY_NOT_FOUND"
+    }
+  },
+  {
+    "id": "hom-edge-013",
+    "input": "Mercedes",
+    "expected": {
+      "mhDte": null,
+      "warning": "TERRITORY_NOT_FOUND"
+    }
+  },
+  {
+    "id": "hom-edge-014",
+    "input": "Calle San Antonio Abad, Colonia Santa Lucía, Avenida Cuscatlán, San Salvador",
+    "expected": {
+      "departmentCode": "06",
+      "municipalityCode": "23",
+      "districtCode": "14",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    }
+  },
+  {
+    "id": "hom-edge-015",
+    "input": "Carretera Comalapa, Finca San Rafael, Suchitoto, Cuscatlán",
+    "expected": {
+      "departmentCode": "07",
+      "municipalityCode": "17",
+      "districtCode": "15",
+      "postalCode": null,
+      "ambiguous": false,
+      "matchType": "exact"
+    }
+  }
+]
