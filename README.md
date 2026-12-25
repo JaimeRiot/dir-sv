@@ -67,22 +67,28 @@ node packages/cli/dist/bin.js validate dte.csv --strict
 
 ```mermaid
 flowchart TD
-    E1["1 normalize"] --> E2["2 territory"]
-    E2 --> E3["3 reference"]
-    E3 --> E4["4 components"]
-    E4 --> E5["5 formatter + confidence"]
+    IN["Dirección en texto libre<br/>«Frente a la iglesia, Colonia Escalón,<br/>79 Av. Norte, Casa #14-B, San Salvador»"]
 
-    IN["Dirección en texto libre"] --> E1
-    E5 --> OUT["ParsedSvAddress"]
-    OUT --> RT["MhDteAddress"]
-    CLI["dir-sv-cli"] --> IN
-    CLI --> RT
-    E2 -.-> CAT[("Catálogo MH V 1.1")]
-    CAT -.-> CLI
+    E1["1 · NORMALIZAR<br/>Limpia la cadena: NFC, quita caracteres invisibles,<br/>colapsa espacios y unifica 1ª / 2ª…<br/>Conserva original y crea vista sin tildes"]
+    E2["2 · TERRITORIO<br/>Escanea de derecha a izquierda y resuelve<br/>departamento · municipio (44) · distrito (262)<br/>con alias, fuzzy acotado y desambiguación de homónimos"]
+    E3["3 · REFERENCIAS<br/>Detecta «frente a», «contiguo a», «a 2 cuadras de»…<br/>y los extrae ANTES de tocar casa o vía<br/>para que la referencia no pise la dirección"]
+    E4["4 · COMPONENTES<br/>Extrae asentamiento, vía, pasaje, polígono,<br/>unidad/casa y texto residual<br/>en orden de mayor a menor especificidad"]
+    E5["5 · FORMATEAR Y CONFIAR<br/>Reconstruye la dirección canónica, arma el bloque<br/>DTE (departamento, municipio, complemento)<br/>y calcula confidence 0.00–1.00 + warnings"]
+
+    CAT[("Catálogo oficial MH V 1.1<br/>14 departamentos<br/>44 municipios<br/>262 distritos + alias")]
+    OUT["ParsedSvAddress<br/>formatted · settlement · streets · unit · reference<br/>territory · mhDte · confidence · warnings"]
+    DTE["MhDteAddress<br/>departamento · municipio · complemento<br/>(listo para firmar un DTE)"]
+    CLI["dir-sv-cli (bin dir-sv)<br/>parse · lookup · migrate · validate<br/>streaming CSV/JSON/NDJSON"]
+
+    IN --> E1 --> E2 --> E3 --> E4 --> E5 --> OUT --> DTE
+    E2 -.->|"consulta catálogo"| CAT
+    CLI -->|"lee direcciones"| IN
+    CLI -->|"entrega DTE"| DTE
+    CAT -.->|"migra códigos 262 → 44 / lookup"| CLI
 
     style IN fill:#dbeafe,stroke:#2563eb,color:#1e293b
     style OUT fill:#dbeafe,stroke:#2563eb,color:#1e293b
-    style RT fill:#ffedd5,stroke:#ea580c,color:#1e293b
+    style DTE fill:#ffedd5,stroke:#ea580c,color:#1e293b
     style CAT fill:#dcfce7,stroke:#16a34a,color:#1e293b
     style CLI fill:#f3e8ff,stroke:#9333ea,color:#1e293b
     classDef stage fill:#e8eefc,stroke:#3b82f6,color:#0f172a
@@ -91,20 +97,22 @@ flowchart TD
 
 **Lectura del diagrama**
 
-| Color | Significado |
+| Color | Qué representa |
 |---|---|
-| Azul | Etapas puras del pipeline (`packages/core/src/pipeline/`). Ninguna etapa usa red ni modelos externos; la misma entrada produce siempre la misma salida. |
-| Verde | Catálogo sellado. Se compila en build a `data/generated/catalog.compiled.ts` (14/44/262 + alias) y viaja dentro del bundle. |
-| Naranja | Proyección DTE: `toMhAddress()` y `dir-sv parse --dte` devuelven `{ departamento, municipio, complemento }` listo para firmar. |
-| Morado | CLI `dir-sv-cli` (bin `dir-sv`): `parse`, `lookup`, `migrate`, `validate`. `migrate`/`validate` usan streaming con backpressure. |
+| Azul | Etapas puras del pipeline (`packages/core/src/pipeline/`). Ninguna sale a la red: la misma entrada da siempre la misma salida. |
+| Verde | Catálogo sellado en el build (`data/generated/catalog.compiled.ts`); viaja dentro del bundle y no se consulta en runtime. |
+| Naranja | Proyección DTE: `toMhAddress()` y `dir-sv parse --dte` devuelven `{ departamento, municipio, complemento }`. |
+| Morado | CLI `dir-sv-cli` (bin `dir-sv`); reutiliza exactamente el mismo parser. |
 
-**Input de ejemplo:** `"Frente a la iglesia, Colonia Escalón, 79 Av. Norte, Casa #14-B, San Salvador"`
+**Recorrido del input de ejemplo:** `"Frente a la iglesia, Colonia Escalón, 79 Av. Norte, Casa #14-B, San Salvador"`
 
-- `normalize` → NFC, espacios colapsados, `"79 Av. Norte"` conservado.
-- `territory` → escaneo de derecha a izquierda: `San Salvador` → depto `06`, municipio `23`, distrito `14`.
-- `reference` → extrae `"Frente a la iglesia"` y lo quita del buffer de componentes.
-- `components` → `settlement: Colonia Escalón`, `streets: [Avenida 79 Norte]`, `unit: Casa 14-B`.
-- `formatter` → `formatted` canónico, `mhDte` DTE y `confidence = 1.00`.
+| Etapa | Qué hace con este texto | Resultado |
+|---|---|---|
+| 1 · normalizar | NFC, espacios colapsados, conserva `79 Av. Norte` | `"frente a la iglesia, colonia escalon, 79 av. norte, casa #14-b, san salvador"` (vista `searchable`) |
+| 2 · territorio | Escaneo derecha→izquierda | depto `06` San Salvador · municipio `23` San Salvador Centro · distrito `14` San Salvador (`matchType: "exact"`) |
+| 3 · referencia | Extrae `"Frente a la iglesia"` del buffer | `reference: "Frente a la iglesia"` |
+| 4 · componentes | Extrae asentamiento, vía y casa | `settlement: Colonia Escalón` · `streets: [Avenida 79 Norte]` · `unit: Casa 14-B` |
+| 5 · formatear | Arma salida canónica y DTE | `mhDte: { departamento: "06", municipio: "23", complemento: "…" }` · `confidence: 1` |
 
 ### Ejemplo con el resultado real
 
@@ -129,18 +137,18 @@ const r = parseSvAddress("Frente a la iglesia, Colonia Escalón, 79 Av. Norte, C
 
 ```mermaid
 flowchart TD
-    subgraph LIB["Librería dir-sv"]
-        A1["parseSvAddress(addr)"] --> A2["ParsedSvAddress"]
-        A3["toMhAddress(addr)"] --> A4["MhDteAddress"]
-        A5["migrateLegacyTerritory({depto, muni})"] --> A6["municipio44 + distrito"]
-        A7["validateMhAddress(mhDte)"] --> A8["{ valid, errors }"]
+    subgraph LIB["Librería dir-sv — funciones públicas"]
+        A1["parseSvAddress(addr)<br/>Parsea y devuelve la dirección estructurada<br/>+ territorio + DTE + confidence"] --> A2["ParsedSvAddress<br/>Objeto completo ya troceado"]
+        A3["toMhAddress(addr)<br/>Atajo que devuelve solo el bloque DTE"] --> A4["MhDteAddress<br/>{ departamento, municipio, complemento }"]
+        A5["migrateLegacyTerritory({ depto, muni })<br/>Convierte código legado 262 → municipio 44"] --> A6["municipio44 + distrito<br/>Código nuevo CAT-013 + nombre distrito"]
+        A7["validateMhAddress(mhDte)<br/>Valida que el DTE exista y cumpla el esquema"] --> A8["{ valid, errors }<br/>Resultado booleano + explicación"]
     end
 
-    subgraph CLI["CLI dir-sv-cli"]
-        B1["parse"] --> A1
-        B2["migrate"] --> A3
-        B3["validate"] --> A7
-        B4["lookup"] --> A6
+    subgraph CLI["CLI dir-sv-cli (bin dir-sv)"]
+        B1["parse<br/>Pasa una dirección por el pipeline"] --> A1
+        B2["migrate<br/>Lee CSV/JSON/NDJSON y enriquece filas"] --> A3
+        B3["validate<br/>Audita códigos y complementos de un archivo"] --> A7
+        B4["lookup<br/>Busca depto, muni, distrito o CP desde terminal"] --> A6
     end
 
     style A2 fill:#dbeafe,stroke:#2563eb,color:#1e293b
@@ -153,13 +161,13 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    SRC["Fuente oficial MH\nxlsx V 1.1"] --> RAW["data/raw/\nCAT-012 · CAT-013 · CAT-008"]
-    RAW --> BUILD["pnpm catalog:build"]
-    BUILD --> GEN["data/generated/\ncatalog.compiled.ts"]
-    GEN --> VERIFY["pnpm catalog:verify\nvalida 14 / 44 / 262"]
-    VERIFY --> BUNDLE["Bundle dir-sv\n~15 KB gzip"]
-    BUNDLE --> API["parseSvAddress · migrateLegacyTerritory\nresolveTerritory · lookup"]
-    DRIFT["Deriva V1.0 → V1.1\nCAT-013: 10 = CABAÑAS ESTE\n11 = CABAÑAS OESTE"] -.-> RAW
+    SRC["Fuente oficial del MH<br/>xlsx V 1.1 descargado de factura.gob.sv<br/>CAT-012 · CAT-013 · CAT-008"] --> RAW["data/raw/<br/>JSON crudos extraídos mecánicamente<br/>+ SOURCES.md con hash, fecha y versión"]
+    RAW --> BUILD["pnpm catalog:build<br/>Valida 14 deptos / 44 munis / 262 distritos<br/>y recompila el catálogo"]
+    BUILD --> GEN["data/generated/<br/>catalog.compiled.ts<br/>(índice compacto que viaja en el bundle)"]
+    GEN --> VERIFY["pnpm catalog:verify<br/>Comprueba que el compilado esté al día<br/>y que los conteos sean 14 / 44 / 262"]
+    VERIFY --> BUNDLE["Bundle dir-sv<br/>~15 KB gzip · 0 dependencias runtime"]
+    BUNDLE --> API["parseSvAddress · migrateLegacyTerritory<br/>resolveTerritory · lookup"]
+    DRIFT["Deriva conocida V1.0 → V1.1<br/>CAT-013 intercambió Cabañas Este/Oeste:<br/>ahora 10 = CABAÑAS ESTE · 11 = CABAÑAS OESTE<br/>y se añadió CAT-008"] -.->|"documentada en CHANGELOG y SOURCES"| RAW
     style SRC fill:#f1f5f9,stroke:#475569,color:#1e293b
     style DRIFT fill:#fee2e2,stroke:#dc2626,color:#1e293b
     style BUNDLE fill:#dbeafe,stroke:#2563eb,color:#1e293b
